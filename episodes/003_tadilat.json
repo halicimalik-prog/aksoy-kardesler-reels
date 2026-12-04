@@ -1,0 +1,92 @@
+{
+  "id": "003",
+  "no": 3,
+  "title": "Tadilat: 250.000 TL nereye gitti?",
+  "hook": "Emre lüks mutfak istedi, Kerem 'hayır' dedi. Neden?",
+  "ozet": "Tadilat bütçesi: boya-zemin 90.000, mutfak 80.000, banyo 60.000, elektrik-tesisat 20.000 = 250.000 TL.",
+  "kasa_once": 6736000,
+  "kasa_sonra": 6486000,
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre holding an expensive marble tile sample in a half-renovated kitchen, workers painting behind him, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, mermer tezgâh koyalım, harika durur!"
+        ],
+        [
+          "Kerem",
+          "Bütçe iki yüz elli bin. Mermer yok."
+        ]
+      ],
+      "ekran_yazisi": "Bütçe: 250.000 TL"
+    },
+    {
+      "n": 2,
+      "sure_sn": 9,
+      "gorsel_prompt": "Kerem reading a budget list in his notebook, the notebook page shown in close-up with four line items, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Boya ve zemin doksan bin."
+        ],
+        [
+          "Kerem",
+          "Mutfak seksen, banyo altmış, elektrik tesisat yirmi bin."
+        ]
+      ],
+      "ekran_yazisi": "90 + 80 + 60 + 20 bin"
+    },
+    {
+      "n": 3,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre sulking with arms crossed on a paint bucket while Kerem calmly approves a simple white kitchen cabinet, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Çok sade oldu."
+        ],
+        [
+          "Kerem",
+          "Alıcı sadeyi sever, temizi sever."
+        ]
+      ],
+      "ekran_yazisi": "Sade = hızlı satış"
+    },
+    {
+      "n": 4,
+      "sure_sn": 7,
+      "gorsel_prompt": "Finished bright renovated living room with fresh paint and light wooden floor, both brothers admiring it, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kasada altı milyon dört yüz seksen altı bin."
+        ],
+        [
+          "Emre",
+          "Şimdi satış zamanı!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: 6.486.000 TL"
+    }
+  ],
+  "caption": "Tadilat: 250.000 TL nereye gitti?\n\nEmre lüks mutfak istedi, Kerem 'hayır' dedi. Neden?\n\nTadilat tam 250.000 TL. Kasa: 6.486.000 TL. Sade ve temiz = hızlı satış. Sen de katılıyor musun?\nKurgusal bir hikâyedir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#tadilat",
+    "#emlak",
+    "#gayrimenkul",
+    "#yatirim",
+    "#kardesler",
+    "#aksoykardesler",
+    "#10milyontl",
+    "#emlakci",
+    "#kiralik",
+    "#satilik",
+    "#paraya",
+    "#dizi",
+    "#yapayzeka",
+    "#reels"
+  ]
+}

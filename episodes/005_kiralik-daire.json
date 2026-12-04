@@ -1,0 +1,88 @@
+{
+  "id": "005",
+  "no": 5,
+  "title": "Kiralık daire: ayda 18.000 TL",
+  "hook": "Sat-al hızlı kazandırdı. Peki kira düzenli akar mı?",
+  "ozet": "1+1 daire 2.000.000 TL + %2 harç = 2.040.000 TL; aylık kira 18.000 TL; yıllık brüt getiri yaklaşık %10,6.",
+  "kasa_once": 10504000,
+  "kasa_sonra": 8464000,
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre showing his phone with a listing for a small one-bedroom apartment near a metro station, Kerem skeptical, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, bu 1+1 iki milyon. Metroya iki dakika."
+        ],
+        [
+          "Kerem",
+          "Sat-al değil, kira düşünelim."
+        ]
+      ],
+      "ekran_yazisi": "1+1 daire: 2.000.000 TL"
+    },
+    {
+      "n": 2,
+      "sure_sn": 9,
+      "gorsel_prompt": "Kerem explaining on a small whiteboard: 18.000 x 12 = 216.000, drawing a percent sign, Emre watching, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Ayda on sekiz bin kira, yılda iki yüz on altı bin."
+        ],
+        [
+          "Kerem",
+          "Yüzde on buçuk brüt getiri."
+        ]
+      ],
+      "ekran_yazisi": "216.000 TL / yıl ≈ %10,6"
+    },
+    {
+      "n": 3,
+      "sure_sn": 8,
+      "gorsel_prompt": "Signing documents at a desk, keys and a small stack of paperwork, Emre taking a selfie with the keys, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Harçla iki milyon kırk bin, değil mi?"
+        ],
+        [
+          "Kerem",
+          "Evet. Kasa sekiz milyon dört yüz altmış dört bin."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: 8.464.000 TL"
+    },
+    {
+      "n": 4,
+      "sure_sn": 7,
+      "gorsel_prompt": "Kerem puts a 'KİRALIK' sign in the apartment window, evening street lights outside, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Şimdi doğru kiracıyı bulacağız."
+        ]
+      ],
+      "ekran_yazisi": "Yarın: kiracı mülakatı"
+    }
+  ],
+  "caption": "Kiralık daire: ayda 18.000 TL\n\nSat-al hızlı kazandırdı. Peki kira düzenli akar mı?\n\n2.040.000 TL'lik daire, 18.000 TL kira. Yıllık brüt getiri ≈ %10,6. Sence kira mı sat-al mı?\nKurgusal bir hikâyedir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#kira",
+    "#emlak",
+    "#gayrimenkul",
+    "#yatirim",
+    "#kardesler",
+    "#aksoykardesler",
+    "#10milyontl",
+    "#emlakci",
+    "#kiralik",
+    "#satilik",
+    "#paraya",
+    "#dizi",
+    "#yapayzeka",
+    "#reels"
+  ]
+}

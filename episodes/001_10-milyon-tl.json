@@ -1,0 +1,88 @@
+{
+  "id": "001",
+  "no": 1,
+  "title": "10 milyon TL'miz var, ne yapacağız?",
+  "hook": "İki kardeş, 10.000.000 TL ve 3 kural. Bakalım kasa büyüyecek mi?",
+  "ozet": "Kardeşler ofisi açar, sermayeyi ve üç kuralı tanıtır.",
+  "kasa_once": 10000000,
+  "kasa_sonra": 10000000,
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre pushes open a glass office door, a new sign reads 'Aksoy Kardeşler Gayrimenkul', Kerem behind a desk, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, hesapta tam on milyon lira var!"
+        ],
+        [
+          "Kerem",
+          "Biliyorum. Şimdi sakin ol."
+        ]
+      ],
+      "ekran_yazisi": "10.000.000 TL"
+    },
+    {
+      "n": 2,
+      "sure_sn": 9,
+      "gorsel_prompt": "Close-up of Kerem opening his black notebook and writing three rules, Emre leaning over his shoulder, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Üç kuralımız var. Bir: kasanın yüzde yirmisine dokunmayız."
+        ],
+        [
+          "Kerem",
+          "İki: tapusu temiz değilse almayız."
+        ]
+      ],
+      "ekran_yazisi": "Kural 1-2"
+    },
+    {
+      "n": 3,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre laughing, pointing at a wall map of Istanbul with colorful pins, Kerem raising one eyebrow, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Üç: hesabı her gün açık söyleriz."
+        ],
+        [
+          "Emre",
+          "Tamam abi. İlk iş ne?"
+        ]
+      ],
+      "ekran_yazisi": "Kural 3"
+    },
+    {
+      "n": 4,
+      "sure_sn": 7,
+      "gorsel_prompt": "Kerem looks straight into camera, laptop behind him showing a bank balance, evening light through window, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Önce küçük, sorunsuz bir daire. Yarın bakıyoruz."
+        ]
+      ],
+      "ekran_yazisi": "Yarın: ilk daire"
+    }
+  ],
+  "caption": "10 milyon TL'miz var, ne yapacağız?\n\nİki kardeş, 10.000.000 TL ve 3 kural. Bakalım kasa büyüyecek mi?\n\nKasa: 10.000.000 TL. Sen olsan ilk parayı nereye koyardın? Yorumlara yaz.\nKurgusal bir hikâyedir.",
+  "hashtags": [
+    "#ilkbolum",
+    "#emlak",
+    "#gayrimenkul",
+    "#yatirim",
+    "#kardesler",
+    "#aksoykardesler",
+    "#10milyontl",
+    "#emlakci",
+    "#kiralik",
+    "#satilik",
+    "#paraya",
+    "#dizi",
+    "#yapayzeka",
+    "#reels"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "010",
+  "no": 10,
+  "title": "Dönem raporu: 10 milyon TL nereye gitti?",
+  "hook": "10 bölümde kasa büyüdü mü küçüldü mü? Rakamlar açık.",
+  "ozet": "Kasa 5.510.000 TL (2 ay kira +36.000 TL dahil); daire maliyeti 2.040.000 TL, arsa 3.060.000 TL; toplam maliyet değeriyle 10.610.000 TL; kâr 610.000 TL.",
+  "kasa_once": 5474000,
+  "kasa_sonra": 5510000,
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 8,
+      "gorsel_prompt": "Kerem and Emre sit at the office table with coffee, a large printed report between them, morning light, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Rapor zamanı. Başlangıç on milyon lira."
+        ],
+        [
+          "Emre",
+          "Şimdi kaç, abi?"
+        ]
+      ],
+      "ekran_yazisi": "Başlangıç: 10.000.000 TL"
+    },
+    {
+      "n": 2,
+      "sure_sn": 9,
+      "gorsel_prompt": "Kerem points to a list on the whiteboard: Kasa, 1+1 daire, Arsa, with numbers beside each, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kasada beş milyon beş yüz on bin."
+        ],
+        [
+          "Kerem",
+          "Kiralık daire iki milyon kırk bin, arsa üç milyon altmış bin."
+        ]
+      ],
+      "ekran_yazisi": "Kasa 5.510.000 + Daire 2.040.000 + Arsa 3.060.000"
+    },
+    {
+      "n": 3,
+      "sure_sn": 8,
+      "gorsel_prompt": "Emre doing math on a calculator, eyes widening, Kerem smiling slightly, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Toplam on milyon altı yüz on bin!"
+        ],
+        [
+          "Kerem",
+          "Altı yüz on bin lira artı. Maliyet değeriyle."
+        ]
+      ],
+      "ekran_yazisi": "Toplam: 10.610.000 TL"
+    },
+    {
+      "n": 4,
+      "sure_sn": 8,
+      "gorsel_prompt": "Both brothers looking straight at the camera, laptop behind them with a teaser slide reading 'Sezon 2: Arsa', vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kâr: daire beş yüz dört, komisyon yetmiş, kira otuz altı bin."
+        ],
+        [
+          "Emre",
+          "Sırada arsa var. Takipte kal!"
+        ]
+      ],
+      "ekran_yazisi": "+610.000 TL"
+    }
+  ],
+  "caption": "Dönem raporu: 10 milyon TL nereye gitti?\n\n10 bölümde kasa büyüdü mü küçüldü mü? Rakamlar açık.\n\nBaşlangıç 10.000.000 TL, şimdi maliyet değeriyle 10.610.000 TL (+610.000 TL). Sırada arsa var! Takipte kal.\nKurgusal bir hikâyedir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#rapor",
+    "#emlak",
+    "#gayrimenkul",
+    "#yatirim",
+    "#kardesler",
+    "#aksoykardesler",
+    "#10milyontl",
+    "#emlakci",
+    "#kiralik",
+    "#satilik",
+    "#paraya",
+    "#dizi",
+    "#yapayzeka",
+    "#reels"
+  ]
+}

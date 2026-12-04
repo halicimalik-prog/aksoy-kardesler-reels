@@ -1,0 +1,15 @@
+{
+  "seri_adi": "Aksoy Kardeşler Gayrimenkul",
+  "baslangic_kasasi_tl": 10000000,
+  "stil": "vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+  "karakterler": {
+    "Kerem": "Kerem, 36-year-old Turkish man, calm and analytical elder brother, short dark hair, trimmed beard, thin round glasses, navy blazer over white shirt, always carries a black notebook",
+    "Emre": "Emre, 31-year-old Turkish man, energetic younger brother, messy dark hair, clean-shaven, grey bomber jacket, white sneakers, always holding a smartphone",
+    "Selma": "Selma, 45-year-old Turkish woman accountant, shoulder-length auburn hair, rectangular red glasses, beige cardigan, warm but strict expression"
+  },
+  "kurallar": [
+    "Kasanın %20'si (2.000.000 TL) dokunulmaz.",
+    "Tapu kaydı temiz değilse almayız.",
+    "Hesabı her bölümde açık söyleriz."
+  ]
+}

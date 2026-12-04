@@ -1,0 +1,92 @@
+{
+  "id": "006",
+  "no": 6,
+  "title": "3 kiracı adayı, 1 daire: kimi seçtik?",
+  "hook": "Biri çok tatlıydı, biri çok zengin gibiydi. Kerem kimi seçti?",
+  "ozet": "Kiracı seçim kriterleri: gelir belgesi, referans, depozito; öğretmen çift seçilir.",
+  "kasa_once": 8464000,
+  "kasa_sonra": 8464000,
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 8,
+      "gorsel_prompt": "Three different tenant candidates waiting in a small living room: a young teacher couple, a loud man with expensive watch, a student, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, saatli adam bayağı zengin."
+        ],
+        [
+          "Kerem",
+          "Zengin görünmek ile ödemek farklı şey."
+        ]
+      ],
+      "ekran_yazisi": "3 aday"
+    },
+    {
+      "n": 2,
+      "sure_sn": 9,
+      "gorsel_prompt": "Kerem asking questions and taking notes while the teacher couple hands over income documents and references, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Maaş bordronuzu ve eski ev sahibi referansınızı alabilir miyim?"
+        ],
+        [
+          "Kiracı",
+          "Tabii, hazırladık."
+        ]
+      ],
+      "ekran_yazisi": "Belge + referans"
+    },
+    {
+      "n": 3,
+      "sure_sn": 8,
+      "gorsel_prompt": "The watch-wearing man refuses to show documents and leaves, Emre looking surprised, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Adam",
+          "Belge mi? Güvenmiyor musunuz bana?"
+        ],
+        [
+          "Kerem",
+          "Güveniyoruz ama kontrol ediyoruz."
+        ]
+      ],
+      "ekran_yazisi": "Belge yok = kira yok"
+    },
+    {
+      "n": 4,
+      "sure_sn": 8,
+      "gorsel_prompt": "The teacher couple signs the rent contract, Kerem handing over keys, warm smile, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Sözleşme tamam, depozito alındı."
+        ],
+        [
+          "Emre",
+          "İlk kira bir ay sonra!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: 8.464.000 TL"
+    }
+  ],
+  "caption": "3 kiracı adayı, 1 daire: kimi seçtik?\n\nBiri çok tatlıydı, biri çok zengin gibiydi. Kerem kimi seçti?\n\nZengin görünen değil, belgesi olan kazandı. Sen kiracıda neye bakarsın?\nKurgusal bir hikâyedir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#kiraci",
+    "#emlak",
+    "#gayrimenkul",
+    "#yatirim",
+    "#kardesler",
+    "#aksoykardesler",
+    "#10milyontl",
+    "#emlakci",
+    "#kiralik",
+    "#satilik",
+    "#paraya",
+    "#dizi",
+    "#yapayzeka",
+    "#reels"
+  ]
+}

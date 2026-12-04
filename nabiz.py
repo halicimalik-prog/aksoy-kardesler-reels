@@ -29,13 +29,13 @@ def main():
             print(f"karar hatası: {e}", flush=True)
             paylas, slot, neden = False, "", "hata"
         if paylas and saat_kapisi.yayinda_mi():
-            r = sh("gh", "workflow", "run", "gunluk-paylasim.yml")
+            r = sh("gh", "workflow", "run", "robot.yml", "-f", "gorev=paylas")
             print(f"{neden} -> paylaşım tetiklendi (rc={r.returncode}) {r.stderr.strip()}", flush=True)
             time.sleep(TETIK_SONRASI_BEKLEME_SN)
         else:
             print(f"{saat_kapisi.simdi():%H:%M} bekle: {neden}", flush=True)
             time.sleep(ARALIK_SN)
-    r = sh("gh", "workflow", "run", "nabiz.yml", "-f", "devral=true")
+    r = sh("gh", "workflow", "run", "robot.yml", "-f", "gorev=nabiz", "-f", "devral=true")
     print(f"Yeni nabız örneği başlatıldı (rc={r.returncode}) {r.stderr.strip()}", flush=True)
 
 
