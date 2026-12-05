@@ -1,88 +1,17 @@
 {
   "id": "001",
   "no": 1,
-  "title": "10 milyon TL'miz var, ne yapacağız?",
-  "hook": "İki kardeş, 10.000.000 TL ve 3 kural. Bakalım kasa büyüyecek mi?",
-  "ozet": "Kardeşler ofisi açar, sermayeyi ve üç kuralı tanıtır.",
-  "kasa_once": 10000000,
-  "kasa_sonra": 10000000,
+  "title": "Abi Bana Güven 🏠😱",
+  "hook": "Emre Kadıköy'de 3 milyona deniz manzaralı daire buldu... ve 750.000 TL kaporayı verdi.",
+  "ozet": "Emre 'Bahattin Amca'ya 750.000 TL kapora verir; daire bodrum katı, deniz bir poster, numara kullanılmıyor. Bahattin yeni bir daire için 1 milyon kapora ister.",
   "sahneler": [
-    {
-      "n": 1,
-      "sure_sn": 8,
-      "gorsel_prompt": "Emre pushes open a glass office door, a new sign reads 'Aksoy Kardeşler Gayrimenkul', Kerem behind a desk, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
-      "diyalog": [
-        [
-          "Emre",
-          "Abi, hesapta tam on milyon lira var!"
-        ],
-        [
-          "Kerem",
-          "Biliyorum. Şimdi sakin ol."
-        ]
-      ],
-      "ekran_yazisi": "10.000.000 TL"
-    },
-    {
-      "n": 2,
-      "sure_sn": 9,
-      "gorsel_prompt": "Close-up of Kerem opening his black notebook and writing three rules, Emre leaning over his shoulder, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
-      "diyalog": [
-        [
-          "Kerem",
-          "Üç kuralımız var. Bir: kasanın yüzde yirmisine dokunmayız."
-        ],
-        [
-          "Kerem",
-          "İki: tapusu temiz değilse almayız."
-        ]
-      ],
-      "ekran_yazisi": "Kural 1-2"
-    },
-    {
-      "n": 3,
-      "sure_sn": 8,
-      "gorsel_prompt": "Emre laughing, pointing at a wall map of Istanbul with colorful pins, Kerem raising one eyebrow, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
-      "diyalog": [
-        [
-          "Kerem",
-          "Üç: hesabı her gün açık söyleriz."
-        ],
-        [
-          "Emre",
-          "Tamam abi. İlk iş ne?"
-        ]
-      ],
-      "ekran_yazisi": "Kural 3"
-    },
-    {
-      "n": 4,
-      "sure_sn": 7,
-      "gorsel_prompt": "Kerem looks straight into camera, laptop behind him showing a bank balance, evening light through window, vertical 9:16, cinematic realistic, handheld camera, warm natural light, Istanbul, subtle film grain",
-      "diyalog": [
-        [
-          "Kerem",
-          "Önce küçük, sorunsuz bir daire. Yarın bakıyoruz."
-        ]
-      ],
-      "ekran_yazisi": "Yarın: ilk daire"
-    }
+    {"n": 1, "sure_sn": 12, "gorsel_prompt": "Office: Kerem with tea; Emre bursts in with a key; kapora reveal; Kerem sprays tea", "diyalog": [["Kerem", "On milyon. Önce tapu, sonra duygu."], ["Emre", "Abi bana güven! Kadıköy'de deniz manzaralı daire!"], ["Kerem", "Ne kadar verdin?"], ["Emre", "Sadece kapora. Yedi yüz elli bin."]], "ekran_yazisi": "KASA 10.000.000 -> 9.250.000 TL"},
+    {"n": 2, "sure_sn": 12, "gorsel_prompt": "Basement: sea poster, mould behind it, disconnected number", "diyalog": [["Emre", "İşte! Deniz manzarası!"], ["Kerem", "Emre... bu bir poster."], ["Telefon", "Aradığınız numara kullanılmamaktadır."]], "ekran_yazisi": ""},
+    {"n": 3, "sure_sn": 10, "gorsel_prompt": "Basement: message from Bahattin, Emre thrilled, Kerem frozen", "diyalog": [["Kerem", "Evladım, bir dairem daha var. Kaporası bir milyon."], ["Emre", "Abi... fırsat bu!"]], "ekran_yazisi": "Devamı yarın 17:45"}
   ],
-  "caption": "10 milyon TL'miz var, ne yapacağız?\n\nİki kardeş, 10.000.000 TL ve 3 kural. Bakalım kasa büyüyecek mi?\n\nKasa: 10.000.000 TL. Sen olsan ilk parayı nereye koyardın? Yorumlara yaz.\nKurgusal bir hikâyedir.",
-  "hashtags": [
-    "#ilkbolum",
-    "#emlak",
-    "#gayrimenkul",
-    "#yatirim",
-    "#kardesler",
-    "#aksoykardesler",
-    "#10milyontl",
-    "#emlakci",
-    "#kiralik",
-    "#satilik",
-    "#paraya",
-    "#dizi",
-    "#yapayzeka",
-    "#reels"
-  ]
+  "caption": "Abi Bana Güven 🏠😱 | Bölüm 1\n\nEmre Kadıköy'de 3 milyona deniz manzaralı daire buldu... ve 750.000 TL kaporayı verdi 💸\nDeniz dediği bodrumdaki poster çıktı 🌊🧱 Bahattin Amca'nın numarası kullanılmıyor...\n\nVe şimdi Bahattin Amca yeni bir daire için 1 MİLYON kapora istiyor 😳\n\nSence Emre yine kanacak mı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Önce tapu, sonra duygu. Kapora vermeden önce e-Devlet'ten tapu kaydına mutlaka bakın!\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": ["#aksoykardesler", "#emlak", "#emlakci", "#komedi", "#mizah", "#dolandirici", "#kapora", "#tapu", "#kadikoy", "#gayrimenkul", "#animasyon", "#dizi", "#reels", "#kesfet", "#yapayzeka"],
+  "higgsfield_job": "0eddfed2-06ad-4260-8dde-2b49a94d4d52",
+  "kasa": {"once": 10000000, "sonra": 9250000},
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/0eddfed2-06ad-4260-8dde-2b49a94d4d52.mp4"
 }

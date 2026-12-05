@@ -4,7 +4,7 @@
   dogrula                 bölüm dosyalarını ve araçları kontrol eder
   status                  kuyruk / hazır stok durumunu yazar
   pick-prepare            hazırlanacak sıradaki bölümü seçer (GITHUB_OUTPUT: hazirla, id, devam)
-  build <id>              kaynak videoyu Reels biçimine getirir, 'hazir-<id>' Release'ine yükler
+  build <id>              kaynak videoyu (videos/<id>.mp4, bölümdeki video_url ya da 'kaynak-<id>' Release) Reels biçimine getirir, 'hazir-<id>' Release'ine yükler
   caption <id>            açıklama metnini yazdırır
   prompt <id>             Higgsfield sahne promptlarını (karakter kartlarıyla) yazdırır
   publish --slot HH:MM    sıradaki hazır videoyu Instagram'a Reel olarak paylaşır, state/posted.json'a yazar
@@ -88,8 +88,12 @@ def hazir_mi(bid):
         a["name"] == "video.mp4" for a in r.get("assets", []))
 
 
+def bolum(bid):
+    return next((b for b in bolumler() if b["id"] == bid), {})
+
+
 def kaynak_var_mi(bid):
-    if (KOK / "videos" / f"{bid}.mp4").exists():
+    if (KOK / "videos" / f"{bid}.mp4").exists() or bolum(bid).get("video_url"):
         return True
     r = release(f"kaynak-{bid}")
     return bool(r) and any(a["name"].lower().endswith(".mp4") for a in r.get("assets", []))
@@ -161,7 +165,7 @@ def k_pick_prepare(_):
             cikti(hazirla="true", id=b["id"], devam="true" if len(hazir) + 1 < HEDEF_STOK else "false")
             return 0
         print(f"Bölüm {b['id']} için kaynak video yok: videos/{b['id']}.mp4 yükle ya da 'kaynak-{b['id']}' Release'i aç.")
-        break  # sıra bozulmasın: sıradaki bölümün videosu gelmeden sonrakini hazırlama
+        break  # sıra bozulmasın: sıradaki bölümün videosu gelmeden sonrakını hazırlama
     cikti(hazirla="false", id="", devam="false")
     return 0
 
@@ -170,6 +174,12 @@ def k_build(a):
     bid = a.id
     WORK.mkdir(exist_ok=True)
     kaynak = KOK / "videos" / f"{bid}.mp4"
+    url = bolum(bid).get("video_url")
+    if not kaynak.exists() and url:
+        kaynak = WORK / "kaynak.mp4"
+        r = subprocess.run(["curl", "-fsSL", "--retry", "3", "-o", str(kaynak), url])
+        if r.returncode != 0:
+            raise RuntimeError(f"video indirilemedi: {url}")
     if not kaynak.exists():
         gh("release", "download", f"kaynak-{bid}", "--pattern", "*.mp4", "--dir", str(WORK / "kaynak"), "--clobber", check=True)
         bulunan = sorted((WORK / "kaynak").glob("*.mp4"))
@@ -197,7 +207,7 @@ def k_prompt(a):
     """Higgsfield'a yapıştırılacak sahne promptlarını yazdırır (karakter kartları otomatik eklenir)."""
     kart = json.loads((KOK / "kanal" / "karakterler.json").read_text(encoding="utf-8"))
     b = next(x for x in bolumler() if x["id"] == a.id)
-    print(f"=== Bölüm {b['id']}: {b['title']} ===  (kasa: {b['kasa_once']:,} -> {b['kasa_sonra']:,} TL)".replace(",", "."))
+    print(f"=== Bölüm {b['id']}: {b['title']} ===")
     for s in b["sahneler"]:
         kim = {k for k, _ in s["diyalog"]} | {n for n in kart["karakterler"] if n in s["gorsel_prompt"]}
         kartlar = " ".join(kart["karakterler"][n] + "." for n in kart["karakterler"] if n in kim)
