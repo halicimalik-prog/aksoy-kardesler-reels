@@ -163,6 +163,8 @@ class Yayinci:
             if kod == "PUBLISHED":
                 mid = cid
             else:
+                if isinstance(e, IGHata):
+                    e.asama = "publish"
                 raise
         return mid, self.permalink(mid)
 

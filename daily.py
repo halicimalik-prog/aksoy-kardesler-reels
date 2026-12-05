@@ -165,7 +165,7 @@ def k_pick_prepare(_):
             cikti(hazirla="true", id=b["id"], devam="true" if len(hazir) + 1 < HEDEF_STOK else "false")
             return 0
         print(f"Bölüm {b['id']} için kaynak video yok: videos/{b['id']}.mp4 yükle ya da 'kaynak-{b['id']}' Release'i aç.")
-        break  # sıra bozulmasın: sıradaki bölümün videosu gelmeden sonrakını hazırlama
+        break  # sıra bozulmasın: sıradaki bölümün videosu gelmeden sonrakini hazırlama
     cikti(hazirla="false", id="", devam="false")
     return 0
 
@@ -271,7 +271,17 @@ def k_publish(a):
         return f"{taban}/fix{n}.mp4"
 
     print(f"Paylaşılıyor: {bid} {sec['title']} (slot: '{a.slot}')")
-    media_id, perma = y.paylas(f"{taban}/video.mp4", aciklama(sec), yeniden_kodla)
+    # Instagram yönlendirmeli (GitHub Release) linkleri çekemeyebilir: önce bölümün doğrudan linki
+    adaylar = [u for u in (sec.get("video_url"), f"{taban}/video.mp4") if u]
+    for i, url in enumerate(adaylar):
+        try:
+            print("video linki:", url)
+            media_id, perma = y.paylas(url, aciklama(sec), yeniden_kodla)
+            break
+        except publisher.IGHata as e:
+            print(f"Instagram hatası ({url}): {e}", file=sys.stderr)
+            if getattr(e, "asama", "") == "publish" or i == len(adaylar) - 1:
+                raise
     simdi = saat_kapisi.simdi()
     kayit = {"id": bid, "tarih": simdi.strftime("%Y-%m-%d"), "saat": simdi.strftime("%H:%M"),
              "slot": a.slot or "", "media_id": media_id, "permalink": perma}
