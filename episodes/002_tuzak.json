@@ -1,0 +1,88 @@
+{
+  "id": "002",
+  "no": 2,
+  "title": "Tuzak 🪤😱",
+  "hook": "Kerem, Bahattin Amca'ya tuzak kurmak için zengin müşteri arıyor... Emre kiralık ceket ve plastik zincirle geliyor.",
+  "ozet": "Kardeşler Bahattin Amca'yı yakalamak için tuzak kurar. Emre zengin müşteri kılığında telefonda 'nakit 10 milyon' der ama gerçek ismini söyler. Ertesi sabah kapıda Bahattin Amca ve bir polis: 'İşte dolandırıcılar bunlar!'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem at the pin map with tea; Emre bursts in with sunglasses, rented white jacket and fake gold chain",
+      "diyalog": [
+        [
+          "Kerem",
+          "Bahattin Amca'yı yakalamanın tek yolu var: zengin bir müşteri."
+        ],
+        [
+          "Emre",
+          "Abi! Zengin müşteri geldi!"
+        ],
+        [
+          "Kerem",
+          "Emre... zincir plastik."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -25.000 TL tuzak masrafı"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Emre feet on desk calling Bahattin in a posh voice; Kerem whispers, then facepalms",
+      "diyalog": [
+        [
+          "Emre",
+          "Bahattin Bey, nakit on milyon hazır. Yarın ofise buyurun."
+        ],
+        [
+          "Kerem",
+          "Sakın gerçek ismini söyleme!"
+        ],
+        [
+          "Emre",
+          "Ben Emre Aksoy! Abim Kerem de burada!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Next morning, silhouettes of Bahattin and a police officer behind the glass door; brothers frozen",
+      "diyalog": [
+        [
+          "Bahattin",
+          "Memur Bey, işte dolandırıcılar bunlar!"
+        ],
+        [
+          "Emre",
+          "Abi... tuzak bize kurulmuş."
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Tuzak 🪤😱 | Bölüm 2\n\nKerem'in planı basit: Bahattin Amca'ya zengin müşteri olup tuzak kurmak 🕵️‍♂️\nEmre kiralık ceket ve plastik zincirle 'zengin' oldu 😎 Kasadan 25.000 TL daha gitti 💸\n\nTelefonda her şey yolundaydı... ta ki Emre gerçek ismini söyleyene kadar 🤦‍♂️\n\nErtesi sabah kapıda Bahattin Amca... ve yanında bir POLİS 🚨\nŞimdi dolandırıcı kim? 😳\n\nSence kardeşler bu işten nasıl sıyrılacak? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Dolandırıcıyı kendin yakalamaya çalışma; dekont, mesaj ve tapu kayıtlarıyla doğrudan savcılığa ya da polise başvur.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tuzak",
+    "#kapora",
+    "#polis",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9250000,
+    "sonra": 9225000
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/cedbfda1-e391-487f-a04b-e51250f69d66.mp4"
+}
