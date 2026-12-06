@@ -9,7 +9,7 @@ Her bölüm ~33 sn, 3 sahne, sonunda merak uyandıran kanca + "Devamı yarın 17
 | 1 | Abi Bana Güven | Emre bodrumdaki "deniz manzaralı" daireye 750.000 kapora verir | 10.000.000 → 9.250.000 |
 | 2 | Tuzak | Zengin müşteri tuzağı; Emre gerçek ismini söyler; Bahattin polisle gelir | → 9.225.000 (kiralık ceket+zincir) |
 | 3 | Önce Tapu | Kerem dekontla aklanır; Bahattin kaçar, şapkasında "Bir dahaki sefere iki milyon" notu | → 9.207.000 (çatlayan cam kapı) |
-| 4 | İlk Gerçek Daire | Kerem tapusu temiz 2+1'i pazarlıkla alır; Emre pazarlığı bozmaya çalışır | 2.400.000 alım + masraflar |
+| 4 | Fazla Ucuz | Kerem piyasanın çok altında, tapusu temiz bir 2+1 bulur; Emre pazarlıkta saçmalar ama satıcı her şeye 'olur' der. Tapuda imza anında Emre satıcının grimsi flat şapkasını fark eder... satıcı arkası dönük, Bahattin'in sesiyle: 'Hoş geldiniz evlatlar.' (yüz görünmez) | kapora 240.000 (−) |
 | 5 | Tadilat | Emre "ustayım" der, duvarı yanlış yıkar | tadilat giderleri |
 | 6 | Satış | Daire kârla satılır | ilk büyük kazanç (ka-ching) |
 | 7 | Kiracı Avı | Kiralık daire; tuhaf kiracı adayları | kira geliri |
@@ -17,3 +17,7 @@ Her bölüm ~33 sn, 3 sahne, sonunda merak uyandıran kanca + "Devamı yarın 17
 | 9 | Kapan | Kardeşler gerçekten hazırlıklı tuzak kurar | — |
 | 10 | Hesaplaşma | Bahattin yakalanır, 750.000 geri gelir | büyük kazanç |
 Sonraki bölümler bu tabloya eklenir; her bölüm bir önceki kancadan devam eder.
+
+## Kullanıcı notları
+- 06.12: Bölüm 4'ten itibaren merak/kanca daha güçlü olsun (her bölüm sonu şok edici bir soru bıraksın).
+- Kredi: mümkün olduğunca az (seedance_2_0_mini 480p, tek redub take, yeniden üretimden kaçınmak için net rol tarifleri).
