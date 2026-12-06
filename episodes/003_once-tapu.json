@@ -1,0 +1,89 @@
+{
+  "id": "003",
+  "no": 3,
+  "title": "Önce Tapu 📄🚨",
+  "hook": "Polis kapıda: 'Sahte on milyonla insanları kandırıyormuşsunuz.' Kerem'in tek silahı: bir dekont.",
+  "ozet": "Polis, Bahattin'in şikâyetiyle kardeşleri suçlar. Kerem dekontla 750.000 TL kaporayı kanıtlar. Bahattin kaçmıştır; yerde şapkası ve 'Bir dahaki sefere iki milyon' notu kalır. Emre cam kapıyı çatlatır.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Police officer accuses the brothers, Bahattin seen from behind; Emre panics, Kerem covers his mouth",
+      "diyalog": [
+        [
+          "Polis",
+          "Şikâyet var. Sahte on milyonla insanları kandırıyormuşsunuz."
+        ],
+        [
+          "Emre",
+          "Abi bana güven, ben konuşurum!"
+        ],
+        [
+          "Kerem",
+          "Sen hiç konuşma."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem shows the bank receipt; officer reads and turns around",
+      "diyalog": [
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu. İşte dekont: yedi yüz elli bin kapora."
+        ],
+        [
+          "Polis",
+          "Bahattin Bey?"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Bahattin gone, cap on the floor; Emre cracks the glass door, reads the note; Kerem looks into camera",
+      "diyalog": [
+        [
+          "Polis",
+          "Kaçtı!"
+        ],
+        [
+          "Emre",
+          "Bir dahaki sefere iki milyon."
+        ],
+        [
+          "Kerem",
+          "Bu sefer biz hazırız."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -18.000 TL cam kapı"
+    }
+  ],
+  "caption": "Önce Tapu 📄🚨 | Bölüm 3\n\nPolis kapıda: 'Sahte on milyonla insanları kandırıyormuşsunuz!' 😳\nEmre konuşmak istedi... Kerem izin vermedi 🤐\n\nKerem'in tek silahı bir dekont: 750.000 TL kapora 🧾\nPolis arkasını döndü... Bahattin Amca yok! Geriye bir şapka ve bir not kaldı:\n'Bir dahaki sefere İKİ MİLYON.' 😱\n\nEmre'nin telaşı da kasaya 18.000 TL'lik cam kapı olarak yansıdı 💸\n\nSence kardeşler Bahattin'i nasıl yakalayacak? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Kapora ve satış ödemelerini elden değil, açıklamalı banka havalesiyle yapın; dekont sizin kalkanınızdır.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#polis",
+    "#tapu",
+    "#dekont",
+    "#kapora",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9225000,
+    "sonra": 9207000
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/0d232829-c8cc-4599-b950-5fd6684e0b0f.mp4"
+}
