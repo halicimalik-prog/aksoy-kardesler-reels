@@ -1,0 +1,89 @@
+{
+  "id": "004",
+  "no": 4,
+  "title": "Fazla Ucuz 🏠🎩",
+  "hook": "Kadıköy'de dört milyonluk daire iki milyona... Tapu temiz. Satıcı her şeye 'olur' diyor. Fazla ucuz değil mi?",
+  "ozet": "Kerem piyasanın çok altında, tapusu temiz bir 2+1 bulur. Emre pazarlığı yukarı yapmaya çalışır, satıcı fiyatı iki milyona indirir. Kardeşler dekontlu havaleyle 200.000 TL kapora verir. Tapuda satıcının gri şapkası... 'Hoş geldiniz evlatlar.'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem shows the listing on the laptop; Emre jumps with joy; Kerem narrows his eyes",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kadıköy'de iki artı bir, tapusu temiz. Değeri dört milyon, fiyatı iki milyon dört yüz."
+        ],
+        [
+          "Emre",
+          "Abi bu bir işaret! Hemen alalım!"
+        ],
+        [
+          "Kerem",
+          "Fazla ucuz..."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Emre bargains upward on the phone; Kerem snatches the phone; soft voice from the phone",
+      "diyalog": [
+        [
+          "Emre",
+          "Amca, üç milyon versek olur mu?"
+        ],
+        [
+          "Kerem",
+          "Emre! Pazarlık aşağı yapılır!"
+        ],
+        [
+          "Satıcı",
+          "Olur evlat. İki milyon. Yarın tapuda."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -200.000 TL kapora"
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Land registry office; seller seen only from behind in a grey flat cap; brothers freeze",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi... o şapka..."
+        ],
+        [
+          "Bahattin",
+          "Hoş geldiniz evlatlar."
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Fazla Ucuz 🏠🎩 | Bölüm 4\n\nKadıköy'de değeri 4 milyon olan daire 2,4 milyona satılıktı 😍 Tapu temiz, ilan düzgün...\nEmre pazarlığı YUKARI yaptı: 'Amca, 3 milyon versek olur mu?' 🤦‍♂️\nSatıcı ise her şeye 'olur' dedi ve fiyatı 2 milyona indirdi 🤔\n\nKerem bu sefer dersini almıştı: kapora dekontlu havaleyle gitti 💸 (-200.000 TL)\n\nTapu günü geldi... karşılarındaki satıcının başında tanıdık bir GRİ ŞAPKA vardı 🎩\n'Hoş geldiniz evlatlar.' 😱\n\nSence bu sefer kim kime tuzak kuruyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Piyasanın çok altındaki fiyat bir fırsat değil, bir sorudur. Tapuda satıcının kimliğini ve vekâletnameyi mutlaka kontrol edin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tapu",
+    "#kapora",
+    "#kadikoy",
+    "#pazarlik",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9207000,
+    "sonra": 9007000
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/1857fed6-8687-4205-92c8-d94527fb2af3.mp4"
+}
