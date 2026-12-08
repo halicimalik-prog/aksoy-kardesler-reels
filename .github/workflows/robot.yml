@@ -367,7 +367,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: ffmpeg
-        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        timeout-minutes: 8
+        run: |
+          command -v ffmpeg && exit 0
+          timeout 240 bash -c 'sudo apt-get install -y -qq --no-install-recommends ffmpeg' && exit 0
+          curl -fsSL --retry 3 https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ -C /tmp
+          sudo cp /tmp/ffmpeg-*-static/ffmpeg /tmp/ffmpeg-*-static/ffprobe /usr/local/bin/
       - name: Birim testleri
         run: python3 -m unittest discover -s tests
       - name: Bölümler, kasa zinciri, araçlar
@@ -394,7 +399,12 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
       - name: ffmpeg
-        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        timeout-minutes: 8
+        run: |
+          command -v ffmpeg && exit 0
+          timeout 240 bash -c 'sudo apt-get install -y -qq --no-install-recommends ffmpeg' && exit 0
+          curl -fsSL --retry 3 https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ -C /tmp
+          sudo cp /tmp/ffmpeg-*-static/ffmpeg /tmp/ffmpeg-*-static/ffprobe /usr/local/bin/
       - name: Sıradaki bölümü seç
         id: sec
         run: python3 daily.py pick-prepare
@@ -445,9 +455,15 @@ jobs:
           else
             echo "devam=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: ffmpeg
+      - name: ffmpeg (yalnızca yeniden kodlama yedeği)
         if: steps.tekrar.outputs.devam == 'true'
-        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          command -v ffmpeg && exit 0
+          timeout 240 bash -c 'sudo apt-get install -y -qq --no-install-recommends ffmpeg' && exit 0
+          curl -fsSL --retry 3 https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ -C /tmp
+          sudo cp /tmp/ffmpeg-*-static/ffmpeg /tmp/ffmpeg-*-static/ffprobe /usr/local/bin/
       - name: Paylaş
         id: yayin
         if: steps.tekrar.outputs.devam == 'true'
