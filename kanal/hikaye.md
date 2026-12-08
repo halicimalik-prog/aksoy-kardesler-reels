@@ -23,3 +23,5 @@ Sonraki bölümler bu tabloya eklenir; her bölüm bir önceki kancadan devam ed
 ## Kullanıcı notları
 - 06.12: Bölüm 4'ten itibaren merak/kanca daha güçlü olsun (her bölüm sonu şok edici bir soru bıraksın).
 - Kredi: mümkün olduğunca az (seedance_2_0_mini 480p, tek redub take, yeniden üretimden kaçınmak için net rol tarifleri).
+- 09.12: Etkileşim için her videoda (kredi harcamadan, ~/tools/kasa.py): ilk 2.4 sn ortada sarı KANCA yazısı (ev.json "hook", ≤30 karakter, merak sorusu/şok cümle), sol üstte "BÖLÜM N" rozeti ("badge"), bitişte 'Devamı yarın 17:45' + 'TAKİP ET, KAÇIRMA!'. Altyazı ~/tools/subs.py.
+- 09.12: Kullanıcı ricası: HATA YAPMA, az krediyle çok iş. Klip promptlarında rolleri ve Bahattin'in kamera açısını (hep arkadan, 'camera NEVER in front of Bahattin') baştan net yaz ki yeniden üretim gerekmesin.
