@@ -1,0 +1,92 @@
+{
+  "id": "005",
+  "no": 5,
+  "title": "Asıl Sahip 👵❓",
+  "hook": "Bahattin Amca tapuda: 'Ben sadece vekilim.' Asıl ev sahibi kapıdan giriyor... ve Emre'yi tanıyor!",
+  "ozet": "Tapuda Kerem Bahattin'i köşeye sıkıştırır ama Bahattin sadece vekil olduğunu söyler. Memur asıl sahibin yolda olduğunu söyler. Kerem bekler. İçeri giren yaşlı hanım Emre'yi görünce 'Oğlum, sen burada ne arıyorsun?' der.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem points at Bahattin (from behind); clerk says owner is on the way",
+      "diyalog": [
+        [
+          "Kerem",
+          "Bahattin Amca! Bu sefer kaçış yok!"
+        ],
+        [
+          "Bahattin",
+          "Kaçan kim evlat? Ben sadece vekilim."
+        ],
+        [
+          "Memur",
+          "Doğru. Asıl sahibi yolda, beş dakikaya burada."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -1.500 TL döner sermaye"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Emre whispers; Kerem crosses arms and waits; Bahattin sips tea",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, polisi arayayım mı?"
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu. Sahibini bekleyelim."
+        ],
+        [
+          "Bahattin",
+          "Bekleyelim bakalım."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Elegant old lady enters and recognises Emre; Kerem turns; Emre sweats",
+      "diyalog": [
+        [
+          "Sahip",
+          "Emre?! Oğlum, sen burada ne arıyorsun?"
+        ],
+        [
+          "Kerem",
+          "Emre... bu kadın kim?"
+        ],
+        [
+          "Emre",
+          "Abi... uzun hikâye."
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Asıl Sahip 👵❓ | Bölüm 5\n\nTapuda Kerem sonunda Bahattin Amca'yı köşeye sıkıştırdı: 'Bu sefer kaçış yok!' 👉\nAma Bahattin hiç istifini bozmadı: 'Ben sadece vekilim.' 🎩☕\nMemur: 'Asıl sahibi yolda, beş dakikaya burada.' ⏰\n\nKapı açıldı... içeri zarif bir teyze girdi ve Emre'yi görünce donup kaldı:\n'Emre?! Oğlum, sen burada ne arıyorsun?' 😳\n\nKerem: 'Emre... bu kadın kim?'\nEmre: 'Abi... uzun hikâye.' 😅\n\nSence bu teyze kim? 👇 Tahminini yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Vekâletle satışta vekâletnamenin güncel olup olmadığını ve asıl malikin rızasını mutlaka kontrol edin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tapu",
+    "#vekalet",
+    "#gizem",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9007000,
+    "sonra": 9005500
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/bee8a47d-7e6b-4a60-be55-8be6034c4ba6.mp4"
+}
