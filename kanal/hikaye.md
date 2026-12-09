@@ -11,7 +11,8 @@ Her bölüm ~33 sn, 3 sahne, sonunda merak uyandıran kanca + "Devamı yarın 17
 | 3 | Önce Tapu | Kerem dekontla aklanır; Bahattin kaçar, şapkasında "Bir dahaki sefere iki milyon" notu | → 9.207.000 (çatlayan cam kapı) |
 | 4 | Fazla Ucuz | Kerem piyasanın çok altında, tapusu temiz bir 2+1 bulur; Emre pazarlıkta saçmalar ama satıcı her şeye 'olur' der. Tapuda imza anında Emre satıcının grimsi flat şapkasını fark eder... satıcı arkası dönük, Bahattin'in sesiyle: 'Hoş geldiniz evlatlar.' (yüz görünmez) | → 9.007.000 (200.000 kapora, dekontlu) |
 | 5 | Asıl Sahip | Bahattin 'ben vekilim' der; asıl sahibi zarif yaşlı hanım gelir ve Emre'yi tanır: 'Oğlum, sen burada ne arıyorsun?' | → 9.005.500 (döner sermaye) |
-| 6 | Uzun Hikâye | (plan) Hanım Emre'nin eski komşusu/sünnet annesi; Bahattin onu da kandırmış; hanım dairesini kardeşlere doğrudan satmayı teklif eder. Kanca: Bahattin'in çantasından Aksoy Emlak'ın eski bir dosyası çıkar | — |
+| 6 | Uzun Hikâye | Nermin Teyze: Emre geçen yaz kedisine bakmış, kedi kaybolmuş (−5.000). 'Bahattin benim kocam!' Kanca: Kerem 'Ya ikisi birden ortaksa?' | → 9.000.500 |
+| 7 | Kedi | (plan) Nermin'in kayıp kedisi Bahattin'in çantasından çıkar/izini sürer; Nermin'in masum olduğu, Bahattin'in onu da kandırdığı anlaşılır; Nermin daireyi kardeşlere gerçek fiyattan dürüstçe satmayı önerir (+ büyük fırsat). Kanca: Bahattin'in telefonuna 'İş tamam mı?' mesajı gelir — gönderen 'Aksoy' soyadlı biri | — |
 | 5b | Tadilat | Emre "ustayım" der, duvarı yanlış yıkar | tadilat giderleri |
 | 6 | Satış | Daire kârla satılır | ilk büyük kazanç (ka-ching) |
 | 7 | Kiracı Avı | Kiralık daire; tuhaf kiracı adayları | kira geliri |

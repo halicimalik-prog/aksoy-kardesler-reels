@@ -1,0 +1,88 @@
+{
+  "id": "006",
+  "no": 6,
+  "title": "Uzun Hikâye 🐈😳",
+  "hook": "Asıl ev sahibi Nermin Teyze, Emre'yi tanıyor... Peki Bahattin Amca'yla ne alakası var?",
+  "ozet": "Nermin Teyze, Emre'nin geçen yaz kedisine baktığını ve kedinin kaybolduğunu anlatır. Kerem vekâleti sorar: 'Bahattin benim kocam!' Bahattin 'Hanım, sen karışma' der. Kerem: 'Ya ikisi birden ortaksa?'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Nermin accuses Emre about her lost cat; Emre's silly excuse; Kerem facepalms",
+      "diyalog": [
+        [
+          "Nermin",
+          "Bu çocuk geçen yaz kedime baktı... kedim kayboldu!"
+        ],
+        [
+          "Emre",
+          "Kaybolmadı teyze, tatile gitti!"
+        ],
+        [
+          "Kerem",
+          "Emre..."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -5.000 TL kedi borcu"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem asks about the proxy; Nermin reveals Bahattin is her husband; brothers' jaws drop",
+      "diyalog": [
+        [
+          "Kerem",
+          "Hanımefendi, bu beye vekâlet verdiniz mi?"
+        ],
+        [
+          "Nermin",
+          "Vekâlet mi? Bahattin benim kocam!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Bahattin (from behind) grumbles; Nermin snaps back; Kerem whispers to Emre",
+      "diyalog": [
+        [
+          "Bahattin",
+          "Hanım, sen karışma."
+        ],
+        [
+          "Nermin",
+          "Otuz yıldır karışıyorum!"
+        ],
+        [
+          "Kerem",
+          "Emre... ya ikisi birden ortaksa?"
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Uzun Hikâye 🐈😳 | Bölüm 6\n\nAsıl ev sahibi Nermin Teyze çıktı... ve Emre'yi çok iyi tanıyor:\n'Bu çocuk geçen yaz kedime baktı... kedim kayboldu!' 🐈\nEmre: 'Kaybolmadı teyze, tatile gitti!' 🤦‍♂️ (Kasa: -5.000 TL kedi borcu 💸)\n\nKerem vekâleti sordu, cevap herkesi dondurdu:\n'Vekâlet mi? Bahattin benim KOCAM!' 😱\n\nBahattin: 'Hanım, sen karışma.'\nNermin: 'Otuz yıldır karışıyorum!' 😂\n\nKerem'in aklında tek soru var: Ya ikisi birden ortaksa? 🤔\nSence Nermin Teyze masum mu, ortak mı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Eşlerden biri adına satış yapılıyorsa vekâletnameyi noterden teyit edin; 'kocam/karım halleder' sözüne güvenmeyin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tapu",
+    "#vekalet",
+    "#kedi",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9005500,
+    "sonra": 9000500
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/2d8bc25d-9790-4080-9d3c-4570f6c5c125.mp4"
+}
