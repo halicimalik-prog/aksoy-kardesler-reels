@@ -12,7 +12,7 @@ Her bölüm ~33 sn, 3 sahne, sonunda merak uyandıran kanca + "Devamı yarın 17
 | 4 | Fazla Ucuz | Kerem piyasanın çok altında, tapusu temiz bir 2+1 bulur; Emre pazarlıkta saçmalar ama satıcı her şeye 'olur' der. Tapuda imza anında Emre satıcının grimsi flat şapkasını fark eder... satıcı arkası dönük, Bahattin'in sesiyle: 'Hoş geldiniz evlatlar.' (yüz görünmez) | → 9.007.000 (200.000 kapora, dekontlu) |
 | 5 | Asıl Sahip | Bahattin 'ben vekilim' der; asıl sahibi zarif yaşlı hanım gelir ve Emre'yi tanır: 'Oğlum, sen burada ne arıyorsun?' | → 9.005.500 (döner sermaye) |
 | 6 | Uzun Hikâye | Nermin Teyze: Emre geçen yaz kedisine bakmış, kedi kaybolmuş (−5.000). 'Bahattin benim kocam!' Kanca: Kerem 'Ya ikisi birden ortaksa?' | → 9.000.500 |
-| 7 | Kedi | (plan) Nermin'in kayıp kedisi Bahattin'in çantasından çıkar/izini sürer; Nermin'in masum olduğu, Bahattin'in onu da kandırdığı anlaşılır; Nermin daireyi kardeşlere gerçek fiyattan dürüstçe satmayı önerir (+ büyük fırsat). Kanca: Bahattin'in telefonuna 'İş tamam mı?' mesajı gelir — gönderen 'Aksoy' soyadlı biri | — |
+| 7 | İnadına Hibe | ONAYLI SENARYO aşağıda | → 13.200.500 |
 | 5b | Tadilat | Emre "ustayım" der, duvarı yanlış yıkar | tadilat giderleri |
 | 6 | Satış | Daire kârla satılır | ilk büyük kazanç (ka-ching) |
 | 7 | Kiracı Avı | Kiralık daire; tuhaf kiracı adayları | kira geliri |
@@ -26,3 +26,21 @@ Sonraki bölümler bu tabloya eklenir; her bölüm bir önceki kancadan devam ed
 - Kredi: mümkün olduğunca az (seedance_2_0_mini 480p, tek redub take, yeniden üretimden kaçınmak için net rol tarifleri).
 - 09.12: Etkileşim için her videoda (kredi harcamadan, ~/tools/kasa.py): ilk 2.4 sn ortada sarı KANCA yazısı (ev.json "hook", ≤30 karakter, merak sorusu/şok cümle), sol üstte "BÖLÜM N" rozeti ("badge"), bitişte 'Devamı yarın 17:45' + 'TAKİP ET, KAÇIRMA!'. Altyazı ~/tools/subs.py.
 - 09.12: Kullanıcı ricası: HATA YAPMA, az krediyle çok iş. Klip promptlarında rolleri ve Bahattin'in kamera açısını (hep arkadan, 'camera NEVER in front of Bahattin') baştan net yaz ki yeniden üretim gerekmesin.
+
+## Bölüm 7 — ONAYLI SENARYO (kullanıcı 09.12 21:55)
+Kanca: "Çanta miyavlıyor?!"  Rozet: BÖLÜM 7. Mekân: tapu dairesi (Bölüm 5-6 ile aynı). Bahattin hep arkadan.
+Sahne 1: Bahattin'in yerdeki çantası kıpırdar.
+ - Emre: "Abi... çanta miyavlıyor!"
+ - (çantadan beyaz tombul kedi Pamuk fırlar) Nermin: "Pamuk! Kızım!"
+ - Emre (zafer pozu): "Gördün mü teyze, bir de bana kızıyorsun! Ben suçsuzum!"
+ - Nermin (yavaşça Bahattin'e döner): "Kedimi de sen mi sakladın?!"
+Sahne 2: Nermin masaya vurur.
+ - Nermin: "Bu ev benim! Kaporayı Kerem'e, evi de Emre'ye hibe ediyorum!"
+ - KASA: +200.000 "Kapora iadesi (Kerem'e)" ve +4.000.000 "Hibe: Kadıköy 2+1 (Emre'ye)" — yeşil, ka-ching. 9.000.500 → 13.200.500
+ - Emre (zıplar): "Abi! Ev sahibi oldum!"
+ - Kerem (şokta): "Emre... hayatımda ilk kez sana güveniyorum."
+Sahne 3: Tezgâhtaki Bahattin'in telefonu titrer; ekranda "İş tamam mı?" (yazıyı kurguda drawtext ile ekle).
+ - Kerem (okur): "Gönderen... Aksoy?!"
+ - Emre (donar): "Abi... o bizim soyadımız!"
+Açıklama sorusu: "Mesajı atan Aksoy kim? Ev gerçekten Emre'nin mi oldu? 👇"
+Bölüm 8 fikri: hibe için tapuda veraset ve intikal vergisi çıkar; Emre'nin ilk ev sahibi faturası kasadan düşer.
