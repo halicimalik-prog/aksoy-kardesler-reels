@@ -44,3 +44,10 @@ Sahne 3: Tezgâhtaki Bahattin'in telefonu titrer; ekranda "İş tamam mı?" (yaz
  - Emre (donar): "Abi... o bizim soyadımız!"
 Açıklama sorusu: "Mesajı atan Aksoy kim? Ev gerçekten Emre'nin mi oldu? 👇"
 Bölüm 8 fikri: hibe için tapuda veraset ve intikal vergisi çıkar; Emre'nin ilk ev sahibi faturası kasadan düşer.
+
+## Bölüm 8 — ONAYLI SENARYO (kullanıcı 10.12 19:43) "Bedava Ev Olmaz"
+Kanca: "Hain aramızda mı?!"  Rozet: BÖLÜM 8. Mekân: tapu dairesi. Bahattin hep arkadan. Nermin: ~70 yaşında, BEYAZ topuz saç, başörtüsüz, inci kolye, mor hırka. Memur: yuvarlak gözlüklü orta yaşlı kadın, gri hırka.
+Sahne 1: Memur: "Hibe için vergi ve harç: üç yüz yirmi bin lira." | Emre: "Abi, ev bedava değil miydi?!" | Kerem: "Bedava ev olmaz, Emre."  KASA: −320.000 "Hibe vergisi + tapu harcı" (13.200.500 → 12.880.500)
+Sahne 2: Kerem Bahattin'in telefonunu tutar: "Bu Aksoy kimmiş, öğrenelim." Numarayı arar... Emre'nin kapüşonlu cebinde bir telefon çalmaya başlar (zil sesi).
+Sahne 3: Herkes Emre'ye döner. Emre çalan telefonu cebinden çıkarır, bembeyaz: "Abi... yemin ederim ben değilim!" | Bahattin (arkadan, kıkırdayarak): "Hoş geldin evlat."
+Açıklama sorusu: "Hain Emre mi? Yoksa biri onu mu kullanıyor? 👇"
