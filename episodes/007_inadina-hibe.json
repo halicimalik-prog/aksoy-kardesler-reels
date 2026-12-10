@@ -1,0 +1,92 @@
+{
+  "id": "007",
+  "no": 7,
+  "title": "İnadına Hibe 🐈🏠💰",
+  "hook": "Çanta miyavlıyor! Kayıp kedi Pamuk, Bahattin Amca'nın çantasından çıkıyor...",
+  "ozet": "Nermin'in kedisi Pamuk, Bahattin'in çantasından çıkar. Emre aklanır. Nermin inadına kaporayı Kerem'e, evi Emre'ye hibe eder; kasa 13.200.500'e çıkar. Bahattin'in telefonuna 'İş tamam mı?' mesajı gelir; gönderen: Aksoy.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Bag meows; white cat Pamuk pops out; Emre victory pose; Nermin turns on Bahattin",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi... çanta miyavlıyor!"
+        ],
+        [
+          "Nermin",
+          "Pamuk! Kızım!"
+        ],
+        [
+          "Emre",
+          "Gördün mü teyze, bir de bana kızıyorsun! Ben suçsuzum!"
+        ],
+        [
+          "Nermin",
+          "Kedimi de sen mi sakladın?!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Nermin slams the counter and gifts the flat; Emre jumps; Kerem stunned",
+      "diyalog": [
+        [
+          "Nermin",
+          "Bu ev benim! Kaporayı Kerem'e, evi de Emre'ye hibe ediyorum!"
+        ],
+        [
+          "Emre",
+          "Abi! Ev sahibi oldum!"
+        ],
+        [
+          "Kerem",
+          "Hayatımda ilk kez sana güveniyorum."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: +200.000 kapora, +4.000.000 hibe"
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Bahattin's phone buzzes: 'İş tamam mı?' from Aksoy; brothers freeze",
+      "diyalog": [
+        [
+          "Kerem",
+          "Gönderen... Aksoy?!"
+        ],
+        [
+          "Emre",
+          "Abi... o bizim soyadımız!"
+        ]
+      ],
+      "ekran_yazisi": "Yeni mesaj - AKSOY: İş tamam mı?"
+    }
+  ],
+  "caption": "İnadına Hibe 🐈🏠💰 | Bölüm 7\n\nÇanta miyavladı... ve kayıp kedi Pamuk, Bahattin Amca'nın çantasından fırladı! 🐈\nEmre sonunda aklandı: 'Gördün mü teyze, bir de bana kızıyorsun! Ben suçsuzum!' 😎\n\nNermin Teyze çılgına döndü ve inadına kararını verdi:\n'Bu ev benim! Kaporayı Kerem'e, evi de Emre'ye hibe ediyorum!' 😱\nKasa ilk kez yeşile döndü: +200.000 TL kapora, +4.000.000 TL ev 💚💰\n\nTam sevinirken Bahattin'in telefonuna bir mesaj düştü:\n'İş tamam mı?' 📱 Gönderen: AKSOY...\n\nSence mesajı atan Aksoy kim? Ev gerçekten Emre'nin mi oldu? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Hibe edilen gayrimenkulde de tapu işlemi yapılır ve veraset ve intikal vergisi doğar; hediye ev bile masrafsız değildir.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tapu",
+    "#hibe",
+    "#kedi",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 9000500,
+    "sonra": 13200500
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/81a1f50e-f378-41de-8d09-9bedebdbb5fb.mp4"
+}
