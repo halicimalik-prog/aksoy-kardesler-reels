@@ -1,0 +1,80 @@
+{
+  "id": "008",
+  "no": 8,
+  "title": "Bedava Ev Olmaz 📱😱",
+  "hook": "Hibe vergisi kasayı vurdu... Kerem 'Aksoy'u aradı ve telefon Emre'nin cebinde çaldı!",
+  "ozet": "Tapu memuru hibe vergisi ve harcını söyler (−320.000). Kerem Bahattin'in telefonundaki 'Aksoy' numarasını arar; Emre'nin cebinde telefon çalar. Emre: 'Yemin ederim ben değilim!' Bahattin: 'Hoş geldin evlat.'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Clerk announces gift tax; Emre wails; Kerem pats him",
+      "diyalog": [
+        [
+          "Memur",
+          "Hibe için vergi ve harç: üç yüz yirmi bin lira."
+        ],
+        [
+          "Emre",
+          "Abi, ev bedava değil miydi?!"
+        ],
+        [
+          "Kerem",
+          "Bedava ev olmaz, Emre."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -320.000 TL"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem calls the number; phone rings in Emre's hoodie pocket",
+      "diyalog": [
+        [
+          "Kerem",
+          "Bu Aksoy kimmiş, öğrenelim."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Everyone stares at Emre; Emre pulls out the ringing phone; Bahattin chuckles from behind",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi... yemin ederim ben değilim!"
+        ],
+        [
+          "Bahattin",
+          "Hoş geldin evlat."
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Bedava Ev Olmaz 📱😱 | Bölüm 8\n\nEmre ev sahibi oldu ama sevinci uzun sürmedi:\n'Hibe için vergi ve harç: 320.000 lira.' 💸\nEmre: 'Abi, ev bedava değil miydi?!' Kerem: 'Bedava ev olmaz, Emre.' 🤷‍♂️\n\nSonra Kerem, Bahattin'e 'İş tamam mı?' diye yazan 'Aksoy'u aradı... 📞\nVe telefon... EMRE'NİN CEBİNDE çaldı! 😱\n\nEmre: 'Abi... yemin ederim ben değilim!'\nBahattin: 'Hoş geldin evlat.' 🎩\n\nHain Emre mi? Yoksa biri onu mu kullanıyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Hediye edilen evde de vergi ve tapu harcı ödenir; 'bedava ev' hesabını bunlarla birlikte yapın.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#tapu",
+    "#hibe",
+    "#vergi",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 13200500,
+    "sonra": 12880500
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/68c36034-058c-44aa-8d99-e37290ff49a6.mp4"
+}
