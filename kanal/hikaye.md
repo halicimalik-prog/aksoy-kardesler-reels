@@ -56,3 +56,33 @@ Açıklama sorusu: "Hain Emre mi? Yoksa biri onu mu kullanıyor? 👇"
 Telefon Emre'nin eski telefonu; Bahattin hattını kullanmış; −2.400 hat faturası (12.878.100). Bahattin siyah arabaya biner; arka koltukta yüzü gölgede bir adam: "Kardeşlerim büyümüş." Emre: "Bizim bir abimiz mi var?!"
 ## Bölüm 10 taslak "Büyük Abi"
 Kardeşler ofiste; Kerem eski aile albümünü çıkarır; yüzü yırtılmış bir fotoğraf: üç çocuk. Emre: "Abi, bu üçüncü çocuk kim?" Kerem: "Babam hiç anlatmadı..." Ofisin kapısı çalar; kapıda siyah takım elbiseli, yüzü gölgede (sadece arkadan/siluet) bir adam, elinde Aksoy Emlak'ın 20 yıllık eski tabelası: "Bu tabela benim de hakkım." Kanca: Gizemli abi, şirketin yarısını istiyor. Kasa: yok ya da küçük gider (çay/simit).
+
+# SEZON 1 — 30 BÖLÜM İSKELETİ (kullanıcı onayı 13.12 01:06)
+## Süreklilik kuralları (kullanıcı: "bölümler bağlantılı olsun, uyuşmazlık olmasın")
+- Her bölüm, bir önceki bölümün SON SAHNESİNİN devamıyla açılır (aynı mekân/an ya da hemen sonrası). Her bölüm yeni bir kancayla biter.
+- Bir sırrı açtığında bir yenisini aç; açılan her sır daha önce ekilmiş bir ipucuna bağlansın (şapka, eski telefon, Pamuk, "Aksoy" mesajı, eski tabela, yırtık fotoğraf).
+- Kasa zinciri hiç kopmaz (önceki kasa.sonra = yeni kasa.once). Ekranda hedef: 20.000.000 TL (Bölüm 11'den itibaren kasa.py'ye "Hedef" satırı eklenebilir).
+- Karakter tutarlılığı: Kerem akıllı/sakin ("Önce tapu, sonra duygu."), Emre saf/iyi niyetli ("Abi bana güven!"), Bahattin yüzü Bölüm 30'a kadar ASLA görünmez, Tarık (büyük abi) Bölüm 12'ye kadar yüzü gölgede, Nermin Teyze ~70 yaş beyaz topuz + kedi Pamuk.
+- Yeni bölüm yazmadan önce bu dosyadaki son 2 bölümün özetini ve kancasını oku.
+
+## 1. Kısım — "Bahattin" (1–10)
+1-9 yayınlandı/sırada (yukarıda). 10 "Büyük Abi": albümde yüzü yırtık üç çocuk fotoğrafı (ipucu); kapıda gölgedeki adam eski tabelayla: "Bu tabela benim de hakkım. Şirketin yarısını almaya geldim."
+## 2. Kısım — "Büyük Abi" (11–20)
+11 Tarık içeri girer (yüz gölgede), babanın el yazısı vasiyet mektubunu gösterir; Kerem: "Önce tapu..." mektupta Kerem'in bilmediği bir arsa adı geçer.
+12 Tarık'ın yüzü ilk kez görünür (Kerem'e benzer ama daha sert); ofiste iki masa savaşı; Emre ikisine de çay taşır, ikisinin de evraklarını karıştırır. Kanca: Tarık'ın cebinden Bahattin'in gri şapkasının aynısı düşer.
+13 Kerem Tarık'ı Bahattin'in ortağı sanar; Emre'nin hibe evini kiraya verme kararı (kira geliri +). Kanca: ilk kiracı adayı "Bahattin Bey'in tavsiyesiyle geldim" der.
+14 Tuhaf kiracılar (komedi); Emre en tuhafını seçer. Kanca: kiracı Tarık'ı tanır.
+15 DÖNÜŞ: Tarık'ı da Bahattin kandırmış (Tarık'ın kaybı: miras arsası). Tarık düşman değil kurban. Kanca: Bahattin üçüne birden mesaj atar: "Arsa ihalesi pazartesi."
+16 Tadilat felaketi (Emre usta rolünde) + kasa gideri. Kanca: duvardan babanın sakladığı eski tapu çıkar.
+17 Eski tapu = mektuptaki arsa. Arsa değeri büyük. Kanca: tapuda arsanın sahibi "Bahattin" görünür.
+18 İlk büyük satış kârı (hibe evi yerine başka bir dairenin al-sat'ı), kasa yükselir. Kanca: alıcı ödemeyi sahte çekle yapmaya çalışır — imza Bahattin'in.
+19 Üç kardeş ilk kez birlikte çalışır; Emre'nin saflığı bir kez işe yarar. Kanca: Nermin Teyze kaybolur, Pamuk ofiste bulunur.
+20 Nermin'i Bahattin'in yanında bulurlar (rehin değil, onu kandırıp ihaleye ortak etmiş). Üç kardeş el sıkışır: "Bahattin'i biz yakalayacağız." Kasa hedefe yaklaşır.
+## 3. Kısım — "Büyük Vurgun" (21–30)
+21-24 Sahte arsa ihalesi planı: Kerem plan, Tarık para, Emre yem. Her bölüm planın bir parçası + Emre'nin bir hatası + kanca.
+25 Plan bozulur, kasa dibe yaklaşır (en büyük düşüş, coin sesi). Kanca: Bahattin'in gerçek adı ortaya çıkar.
+26-28 Karşı hamle; Nermin ve Pamuk kilit rol; Bahattin'in eski kurbanları ortaya çıkar.
+29 İhale günü; kasa rekor kırar. Kanca: Bahattin kaçar — ama şapkasını unutur (ilk bölümdeki şapka motifi).
+30 FİNAL: Bahattin yakalanır, YÜZÜ İLK KEZ GÖRÜNÜR. Kasa hedefi (20M) aşılır mı? Son sahne: 2. sezon kancası (ör. Emre'ye gizemli bir tapu daveti / yurt dışından bir mektup).
+## Etkileşim
+- Bazı bölüm sonlarında yorum sorusu ("Hangi kiracıyı seçsinler?"); en çok yorum alan seçenek bir sonraki bölümde kullanılır.
