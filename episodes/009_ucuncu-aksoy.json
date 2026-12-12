@@ -1,0 +1,88 @@
+{
+  "id": "009",
+  "no": 9,
+  "title": "Üçüncü Aksoy 📱🚗",
+  "hook": "Emre'nin cebinde çalan telefon... Emre'nin eski telefonu çıktı! Peki siyah arabadaki gölge kim?",
+  "ozet": "Çalan telefon, Emre'nin geçen yaz Nermin'in evinde unuttuğu eski telefonudur; Bahattin onun hattını kullanmıştır. Nermin faturaları da Emre'ye keser (−2.400). Bahattin dışarıda siyah bir arabaya biner; arka koltuktaki gölge adam 'Kardeşlerim büyümüş' der. Emre: 'Bizim bir abimiz mi var?!'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem examines the old phone; Emre remembers; Nermin scolds",
+      "diyalog": [
+        [
+          "Kerem",
+          "Bu telefon... senin eski telefonun!"
+        ],
+        [
+          "Emre",
+          "Geçen yaz Nermin Teyze'nin evinde unutmuştum!"
+        ],
+        [
+          "Nermin",
+          "Kediye bakarken bıraktın ya!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem accuses Bahattin; Bahattin stands (from behind); Nermin waves a bill",
+      "diyalog": [
+        [
+          "Kerem",
+          "Demek Emre'nin hattını sen kullandın!"
+        ],
+        [
+          "Bahattin",
+          "Akıllısın evlat... ama geç kaldın."
+        ],
+        [
+          "Nermin",
+          "Faturaları da bana geldi, Emre!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -2.400 TL hat faturası"
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Street; Bahattin gets into a black car; shadowed man in the back seat; brothers frozen",
+      "diyalog": [
+        [
+          "Gizemli adam",
+          "Kardeşlerim büyümüş."
+        ],
+        [
+          "Emre",
+          "Abi... bizim bir abimiz mi var?!"
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Üçüncü Aksoy 📱🚗 | Bölüm 9\n\nEmre'nin cebinde çalan telefon... Emre'nin geçen yaz Nermin Teyze'nin evinde unuttuğu ESKİ TELEFONU çıktı! 📱\nYani Bahattin Amca bunca zamandır Emre'nin hattını kullanıyormuş 😳\nÜstüne Nermin Teyze faturaları da Emre'ye kesti 💸 (−2.400 TL)\n\nBahattin: 'Akıllısın evlat... ama geç kaldın.' 🎩\nDışarıda siyah bir araba bekliyordu. Arka camdan bir gölge seslendi:\n'Kardeşlerim büyümüş.' 🖤\n\nEmre: 'Abi... bizim bir abimiz mi var?!' 😱\n\nSence arabadaki gölge kim? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Kullanmadığınız eski hatlarınızı kapatın; başkası sizin adınıza kullanabilir.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#dolandirici",
+    "#gizem",
+    "#abi",
+    "#aile",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12880500,
+    "sonra": 12878100
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/88af318b-8ae2-4836-9f56-7ea87dcd7f7c.mp4"
+}

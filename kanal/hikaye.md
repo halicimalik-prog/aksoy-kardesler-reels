@@ -51,3 +51,8 @@ Sahne 1: Memur: "Hibe için vergi ve harç: üç yüz yirmi bin lira." | Emre: "
 Sahne 2: Kerem Bahattin'in telefonunu tutar: "Bu Aksoy kimmiş, öğrenelim." Numarayı arar... Emre'nin kapüşonlu cebinde bir telefon çalmaya başlar (zil sesi).
 Sahne 3: Herkes Emre'ye döner. Emre çalan telefonu cebinden çıkarır, bembeyaz: "Abi... yemin ederim ben değilim!" | Bahattin (arkadan, kıkırdayarak): "Hoş geldin evlat."
 Açıklama sorusu: "Hain Emre mi? Yoksa biri onu mu kullanıyor? 👇"
+
+## Bölüm 9 (12.12, yayında olacak 13.12) "Üçüncü Aksoy"
+Telefon Emre'nin eski telefonu; Bahattin hattını kullanmış; −2.400 hat faturası (12.878.100). Bahattin siyah arabaya biner; arka koltukta yüzü gölgede bir adam: "Kardeşlerim büyümüş." Emre: "Bizim bir abimiz mi var?!"
+## Bölüm 10 taslak "Büyük Abi"
+Kardeşler ofiste; Kerem eski aile albümünü çıkarır; yüzü yırtılmış bir fotoğraf: üç çocuk. Emre: "Abi, bu üçüncü çocuk kim?" Kerem: "Babam hiç anlatmadı..." Ofisin kapısı çalar; kapıda siyah takım elbiseli, yüzü gölgede (sadece arkadan/siluet) bir adam, elinde Aksoy Emlak'ın 20 yıllık eski tabelası: "Bu tabela benim de hakkım." Kanca: Gizemli abi, şirketin yarısını istiyor. Kasa: yok ya da küçük gider (çay/simit).
