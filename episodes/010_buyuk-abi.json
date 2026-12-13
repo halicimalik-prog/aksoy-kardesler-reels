@@ -1,0 +1,76 @@
+{
+  "id": "010",
+  "no": 10,
+  "title": "Büyük Abi 👤🪧",
+  "hook": "Eski aile albümünde yüzü yırtılmış üçüncü bir çocuk... Ve kapıda gölgedeki bir adam.",
+  "ozet": "Kardeşler ofise döner; Kerem eski albümde üç çocuğun fotoğrafını bulur, birinin yüzü yırtık. Kapı çalar; gölgede bir adam eski tabelayı getirir: 'Bu tabela benim de hakkım. Ben Tarık. Tarık Aksoy. Şirketin yarısını almaya geldim.'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem opens the old family album; torn photo of three boys",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, bu üçüncü çocuk kim?"
+        ],
+        [
+          "Kerem",
+          "Babam hiç anlatmadı..."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -350 TL taksi"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Knock; backlit stranger with an old sign behind the glass door; Emre opens",
+      "diyalog": [
+        [
+          "Emre",
+          "Buyurun?"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Backlit stranger leans the old sign on the wall and introduces himself",
+      "diyalog": [
+        [
+          "Tarık",
+          "Bu tabela benim de hakkım."
+        ],
+        [
+          "Tarık",
+          "Ben Tarık. Tarık Aksoy. Şirketin yarısını almaya geldim."
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın 17:45"
+    }
+  ],
+  "caption": "Büyük Abi 👤🪧 | Bölüm 10\n\nArabadaki gölgenin sesi hâlâ kulaklarında: 'Kardeşlerim büyümüş...' 🖤\nOfise dönen Kerem eski aile albümünü açtı. Bir fotoğraf: üç çocuk... ve birinin yüzü yırtılmış 📸\nEmre: 'Abi, bu üçüncü çocuk kim?'\nKerem: 'Babam hiç anlatmadı...'\n\nKapı çaldı 🚪 Gölgede bir adam, elinde Aksoy Emlak'ın eski tabelası:\n'Bu tabela benim de hakkım. Ben Tarık. TARIK AKSOY. Şirketin yarısını almaya geldim.' 😱\n\nSence Tarık gerçekten abileri mi? Yoksa Bahattin'in yeni oyunu mu? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Aile şirketinde hisse ve miras konularını mutlaka yazılı belge ve noter kaydıyla netleştirin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#abi",
+    "#aile",
+    "#miras",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12878100,
+    "sonra": 12877750
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/5b26a4e4-0896-45b0-a19c-399f54d09353.mp4"
+}

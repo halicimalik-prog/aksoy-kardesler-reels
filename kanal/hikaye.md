@@ -86,3 +86,6 @@ Kardeşler ofiste; Kerem eski aile albümünü çıkarır; yüzü yırtılmış 
 30 FİNAL: Bahattin yakalanır, YÜZÜ İLK KEZ GÖRÜNÜR. Kasa hedefi (20M) aşılır mı? Son sahne: 2. sezon kancası (ör. Emre'ye gizemli bir tapu daveti / yurt dışından bir mektup).
 ## Etkileşim
 - Bazı bölüm sonlarında yorum sorusu ("Hangi kiracıyı seçsinler?"); en çok yorum alan seçenek bir sonraki bölümde kullanılır.
+
+## Bölüm 10 (13.12 üretildi, 14.12 yayında) 'Büyük Abi' — ÖZET
+Ofis, akşam. Albüm: üç çocuk, en uzunun yüzü yırtık. Kapıda silüet adam, eski BOŞ tahta tabela. 'Bu tabela benim de hakkım. Ben Tarık. Tarık Aksoy. Şirketin yarısını almaya geldim.' Kasa 12.877.750 (−350 taksi). Bölüm 11 buradan devam: Tarık içeri girer, vasiyet mektubu.
