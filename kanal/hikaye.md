@@ -89,3 +89,6 @@ Kardeşler ofiste; Kerem eski aile albümünü çıkarır; yüzü yırtılmış 
 
 ## Bölüm 10 (13.12 üretildi, 14.12 yayında) 'Büyük Abi' — ÖZET
 Ofis, akşam. Albüm: üç çocuk, en uzunun yüzü yırtık. Kapıda silüet adam, eski BOŞ tahta tabela. 'Bu tabela benim de hakkım. Ben Tarık. Tarık Aksoy. Şirketin yarısını almaya geldim.' Kasa 12.877.750 (−350 taksi). Bölüm 11 buradan devam: Tarık içeri girer, vasiyet mektubu.
+
+## Bölüm 11 (14.12 üretildi, 15.12 yayında) 'Vasiyet' — ÖZET
+Tarık (arkadan/silüet) zarfı bırakır; Kerem 'Önce tapu, sonra duygu' (noter −1.850 → 12.875.900). Mektup: 'Oğullarım... Beykoz'daki arsa üçünüzündür.' Tarık: 'Vardı. Bahattin satmaya çalışıyor.' Kerem'in telefonuna BAHATTİN'den: 'Abinize selam söyleyin.' Emre: 'Abi... bizi izliyor!' (Tarık pencere önünde.) Bölüm 12 buradan: pencereden bakarlar; Tarık döner ve yüzü İLK KEZ görünür; cebinden gri şapka düşer (iskelet: Bölüm 12).

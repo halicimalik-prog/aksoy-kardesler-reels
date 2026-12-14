@@ -1,0 +1,88 @@
+{
+  "id": "011",
+  "no": 11,
+  "title": "Vasiyet 📜📱",
+  "hook": "Tarık babalarının mektubunu getirdi: Beykoz'da bir arsa... ve Bahattin onu satmaya çalışıyor!",
+  "ozet": "Tarık, babanın ölmeden önce bıraktığı mektubu getirir. Kerem önce belge ister (noter −1.850). Mektup: 'Oğullarım... Beykoz'daki arsa üçünüzündür.' Tarık: 'Bahattin satmaya çalışıyor.' Kerem'in telefonuna Bahattin'den mesaj: 'Abinize selam söyleyin.' Emre: 'Bizi izliyor!'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Tarık (backlit, from behind) leaves an envelope; Kerem deadpan; Emre dramatic",
+      "diyalog": [
+        [
+          "Tarık",
+          "Babam ölmeden önce bunu bana bıraktı."
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu."
+        ],
+        [
+          "Emre",
+          "Abi, şimdi tam duygu zamanı!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -1.850 TL noter"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem reads the letter; Emre excited; Tarık at the door",
+      "diyalog": [
+        [
+          "Kerem",
+          "Oğullarım... Beykoz'daki arsa üçünüzündür."
+        ],
+        [
+          "Emre",
+          "Bizim arsamız mı varmış?!"
+        ],
+        [
+          "Tarık",
+          "Vardı. Bahattin satmaya çalışıyor."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Phone message from Bahattin; Kerem reads; Emre looks at the window",
+      "diyalog": [
+        [
+          "Kerem",
+          "Abinize selam söyleyin..."
+        ],
+        [
+          "Emre",
+          "Abi... bizi izliyor!"
+        ]
+      ],
+      "ekran_yazisi": "Yeni mesaj - BAHATTİN: Abinize selam söyleyin."
+    }
+  ],
+  "caption": "Vasiyet 📜📱 | Bölüm 11\n\nKendini 'Tarık Aksoy' diye tanıtan adam masaya eski bir zarf bıraktı:\n'Babam ölmeden önce bunu bana bıraktı.' ✉️\nKerem: 'Önce tapu, sonra duygu.' Emre: 'Abi, şimdi tam duygu zamanı!' 😭\n(Kerem tabii önce noterden onaylattı: −1.850 TL 💸)\n\nMektupta tek cümle: 'Oğullarım... Beykoz'daki arsa üçünüzündür.' 🏞️\nTarık: 'Vardı. Bahattin satmaya çalışıyor.' 😳\n\nTam o anda Kerem'in telefonu titredi... Gönderen: BAHATTİN\n'Abinize selam söyleyin.' 📱\nEmre: 'Abi... bizi izliyor!' 👀\n\nSence Bahattin kardeşleri nereden izliyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Vasiyet ve miras belgelerini mutlaka noterde ve tapuda doğrulatın; elden mektup tek başına yetmez.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#vasiyet",
+    "#miras",
+    "#arsa",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12877750,
+    "sonra": 12875900
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/89428b00-6246-4604-8b28-32e4002abfe8.mp4"
+}
