@@ -92,3 +92,6 @@ Ofis, akşam. Albüm: üç çocuk, en uzunun yüzü yırtık. Kapıda silüet ad
 
 ## Bölüm 11 (14.12 üretildi, 15.12 yayında) 'Vasiyet' — ÖZET
 Tarık (arkadan/silüet) zarfı bırakır; Kerem 'Önce tapu, sonra duygu' (noter −1.850 → 12.875.900). Mektup: 'Oğullarım... Beykoz'daki arsa üçünüzündür.' Tarık: 'Vardı. Bahattin satmaya çalışıyor.' Kerem'in telefonuna BAHATTİN'den: 'Abinize selam söyleyin.' Emre: 'Abi... bizi izliyor!' (Tarık pencere önünde.) Bölüm 12 buradan: pencereden bakarlar; Tarık döner ve yüzü İLK KEZ görünür; cebinden gri şapka düşer (iskelet: Bölüm 12).
+
+## Bölüm 12 (15.12 üretildi, 16.12 yayında) 'Yüz' — ÖZET
+Pencere: sokak boş ('Kimse yok abi!'). Kerem perdeyi kapatır: 'Bahattin hep bir adım önde...' Tarık lamba ışığına çıkar, YÜZÜ İLK KEZ görünür (45 yaş, geriye taranmış siyah saç, kırlaşmış şakaklar, kırçıl sakal, siyah takım + siyah gömlek; karakter sayfası Higgsfield f3b44a6e-05e1-47e2-a9e9-44febe6f4d4d — sonraki bölümlerde @Image4 olarak kullan). Emre: 'Abi... bu adam sana benziyor!' Tarık: 'Babamıza benziyorum, evlat.' Emre çay ikram eder (çay+simit −180 → 12.875.720), Tarık'ın cebinden gri kasket düşer. Emre: 'Abi... o şapka!' Bölüm 13 buradan: Kerem şapkayı alır, Tarık'ı Bahattin'in ortağı sanar (iskelet 13).

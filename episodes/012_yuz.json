@@ -1,0 +1,76 @@
+{
+  "id": "012",
+  "no": 12,
+  "title": "Yüz 👤🧢",
+  "hook": "Tarık ışığa çıktı ve yüzü ilk kez göründü... sonra cebinden Bahattin'in şapkasının aynısı düştü!",
+  "ozet": "Kardeşler pencereye koşar, sokak boş. Kerem: 'Bahattin hep bir adım önde...' Tarık ışığa çıkar, yüzü ilk kez görünür. Emre: 'Abi... bu adam sana benziyor!' Tarık: 'Babamıza benziyorum, evlat.' Emre çay getirir (çay+simit −180), Tarık'ın cebinden gri kasket düşer. Emre: 'Abi... o şapka!'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem and Emre at the window, empty street; Kerem closes the curtain; Tarık in the background",
+      "diyalog": [
+        [
+          "Emre",
+          "Kimse yok abi!"
+        ],
+        [
+          "Kerem",
+          "Bahattin hep bir adım önde..."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Tarık steps into the lamp light, face revealed; Emre points",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi... bu adam sana benziyor!"
+        ],
+        [
+          "Tarık",
+          "Babamıza benziyorum, evlat."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Emre offers tea; a grey flat cap falls from Tarık's pocket",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi... o şapka!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -180 TL çay + simit"
+    }
+  ],
+  "caption": "Yüz 👤🧢 | Bölüm 12\n\nPencereye koştular... sokak bomboş. 🌃\nKerem perdeyi kapattı: 'Bahattin hep bir adım önde...' 😟\n\nVe Tarık ilk kez ışığa çıktı. 💡\nEmre: 'Abi... bu adam sana benziyor!' 😳\nTarık: 'Babamıza benziyorum, evlat.'\n\nEmre hemen çay getirdi (gece çay + simit: −180 TL 💸)...\nTarık bardağa uzanırken cebinden bir şey düştü: GRİ BİR KASKET. 🧢\nEmre: 'Abi... o şapka!' 😱\n\nSence Tarık, Bahattin'le birlikte mi çalışıyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Akraba da olsa, ortaklık ve miras konusunda kimliği ve belgeleri resmi kayıtlardan doğrulayın; benzerlik delil değildir.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#abi",
+    "#kardes",
+    "#miras",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12875900,
+    "sonra": 12875720
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/403e8ca1-730a-47db-86eb-a1237c15c3de.mp4"
+}
