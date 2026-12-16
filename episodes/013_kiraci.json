@@ -1,0 +1,80 @@
+{
+  "id": "013",
+  "no": 13,
+  "title": "Kiracı 🏠🔑",
+  "hook": "Emre'nin evine ilk kiracı geldi, kirayı peşin ödedi... ve 'Bahattin Bey'in tavsiyesiyle geldim' dedi!",
+  "ozet": "Kerem yerdeki gri kasketi alır: 'Bu şapka... Bahattin'in!' Tarık: 'Herkesin bir şapkası var, Kerem.' Kerem: 'Kira geliri lazım. Emre'nin evini kiraya veriyoruz.' Emre: 'İlanı ben verdim bile!' Kapıda ilk kiracı, kirayı peşin verir (+35.000). Emre: 'Abi, ilk kiracımız!' Kiracı: 'Bahattin Bey'in tavsiyesiyle geldim.'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem picks up the grey cap and confronts Tarık; Tarık pockets it calmly",
+      "diyalog": [
+        [
+          "Kerem",
+          "Bu şapka... Bahattin'in!"
+        ],
+        [
+          "Tarık",
+          "Herkesin bir şapkası var, Kerem."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem at the desk with calculator; Emre proud with phone; Tarık arms crossed",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kira geliri lazım. Emre'nin evini kiraya veriyoruz."
+        ],
+        [
+          "Emre",
+          "Abi bana güven! İlanı ben verdim bile!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "A moustached stranger hands Emre an envelope at the door; everyone freezes",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi, ilk kiracımız!"
+        ],
+        [
+          "Kiracı",
+          "Bahattin Bey'in tavsiyesiyle geldim."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: +35.000 TL ilk kira peşin"
+    }
+  ],
+  "caption": "Kiracı 🏠🔑 | Bölüm 13\n\nKerem yerdeki gri kasketi aldı: 'Bu şapka... Bahattin'in!' 🧢\nTarık hiç istifini bozmadı: 'Herkesin bir şapkası var, Kerem.' 😶\n\nKasa erimesin diye karar verildi: Emre'nin hibe evi kiraya veriliyor! 🏠\nEmre: 'Abi bana güven! İlanı ben verdim bile!' 📱🤦\n\nKapı çaldı... Bıyıklı, gözlüklü bir bey zarfı uzattı: ilk kira peşin! (+35.000 TL 💰)\nEmre: 'Abi, ilk kiracımız!' 🥳\nKiracı gülümsedi: 'Bahattin Bey'in tavsiyesiyle geldim.' 😱\n\nSence kiracıyı almalılar mı, kapı dışarı mı etmeliler? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Kiracıya evi vermeden önce kimliğini, referanslarını ve gelirini kontrol edin; sözleşmeyi yazılı yapın, depozitoyu ve kirayı banka üzerinden alın.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#kiraci",
+    "#kiralik",
+    "#ev",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12875720,
+    "sonra": 12910720
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/7b61d4f2-4be6-40da-9aba-f901a5610a64.mp4"
+}
