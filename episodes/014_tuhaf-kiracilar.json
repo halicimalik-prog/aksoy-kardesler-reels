@@ -1,0 +1,76 @@
+{
+  "id": "014",
+  "no": 14,
+  "title": "Tuhaf Kiracılar 🐓🏠",
+  "hook": "Kerem kiracıyı sorguya çekti, kapıya horozlu bir aday geldi... ve kiracı Tarık'ı görünce dondu kaldı!",
+  "ozet": "Kerem kiracıyı sorgular: 'Önce kimlik, sonra referans.' (sicil sorgusu −250). Kiracı: 'Referansım sağlam, Kerem Bey.' Kapıda horozlu ikinci aday: 'Ev burası mı? Horozum da gelecek!' Emre: 'Abi bana güven, horoz çok sessiz!' Horoz Kerem'in yüzüne öter. Tarık içeri girer; kiracı onu görünce: 'Tarık Bey? Siz burada mısınız?'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem interviews the moustached tenant at the desk; tenant slides a blank card",
+      "diyalog": [
+        [
+          "Kerem",
+          "Önce kimlik, sonra referans."
+        ],
+        [
+          "Kiracı",
+          "Referansım sağlam, Kerem Bey."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -250 TL sicil sorgusu"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "A young man in a green tracksuit with a rooster at the door; Emre pets the rooster; rooster crows at Kerem",
+      "diyalog": [
+        [
+          "Horozcu",
+          "Ev burası mı? Horozum da gelecek!"
+        ],
+        [
+          "Emre",
+          "Abi bana güven, horoz çok sessiz!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 9,
+      "gorsel_prompt": "Tarık walks in; the tenant stands up shocked; Tarık freezes",
+      "diyalog": [
+        [
+          "Kiracı",
+          "Tarık Bey? Siz burada mısınız?"
+        ]
+      ],
+      "ekran_yazisi": ""
+    }
+  ],
+  "caption": "Tuhaf Kiracılar 🐓🏠 | Bölüm 14\n\nKerem, 'Bahattin Bey'in tavsiyesiyle' gelen kiracıyı hemen sorguya çekti:\n'Önce kimlik, sonra referans.' 🕵️ (sicil sorgusu: −250 TL 💸)\nKiracı gülümsedi: 'Referansım sağlam, Kerem Bey.' 😏\n\nDerken kapıda ikinci aday belirdi... kucağında canlı bir horozla! 🐓\n'Ev burası mı? Horozum da gelecek!'\nEmre: 'Abi bana güven, horoz çok sessiz!' 🤗\n...horoz tam Kerem'in yüzüne öttü. 🤦\n\nO sırada Tarık içeri girdi. Kiracı yerinden fırladı:\n'Tarık Bey? Siz burada mısınız?' 😱\n\nSence kiracı Tarık'ı nereden tanıyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Kiracı adayının kimliğini, çalıştığı yeri ve önceki ev sahibini mutlaka arayıp doğrulayın; 'tanıdık tavsiyesi' tek başına referans değildir.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#kiraci",
+    "#kiralik",
+    "#horoz",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12910720,
+    "sonra": 12910470
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/63dd1760-8ee9-479c-b8ae-bb663112926e.mp4"
+}
