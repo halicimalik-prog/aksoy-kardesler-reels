@@ -90,8 +90,8 @@ def main(src, dst, evp):
         # rozet
         if ev.get("badge"):
             bw = d.textlength(ev["badge"], font=F_BADGE) + 36
-            d.rounded_rectangle([28, 96, 28 + bw, 150], 10, fill=(220, 30, 40, 235))
-            d.text((46, 102), ev["badge"], font=F_BADGE, fill="white")
+            d.rounded_rectangle([28, 24, 28 + bw, 78], 10, fill=(220, 30, 40, 235))
+            d.text((46, 30), ev["badge"], font=F_BADGE, fill="white")
         # kasa
         d.rounded_rectangle([250, 86, 830, 232], 18, fill=(15, 18, 24, 205))
         ctext(d, 96, "KASA", F_KL, (255, 205, 40, 255))
