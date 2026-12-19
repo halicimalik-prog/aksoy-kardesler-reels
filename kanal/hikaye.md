@@ -101,3 +101,31 @@ Kerem yerdeki gri kasketi alır: 'Bu şapka... Bahattin'in!' Tarık kasketi geri
 
 ## Bölüm 14 (17.12 üretildi, 18.12 yayında) 'Tuhaf Kiracılar' — ÖZET
 Kerem masada kiracıyı sorgular: 'Önce kimlik, sonra referans.' (sicil sorgusu −250 → 12.910.470). Kiracı boş bir kart uzatır: 'Referansım sağlam, Kerem Bey.' Kapıda ikinci aday (yeşil eşofmanlı genç, kucağında kırmızı horoz): 'Ev burası mı? Horozum da gelecek!' Emre: 'Abi bana güven, horoz çok sessiz!' — horoz Kerem'in yüzüne öter. Tarık arka kapıdan girer; kiracı ayağa fırlar: 'Tarık Bey? Siz burada mısınız?' Tarık donar. Kiracı yüz referansı: Higgsfield görsel 6c8d004e-5ec6-4343-ad35-bbb8eb632673 (@Image5; sonraki bölümlerde kullan). Bölüm 15 buradan: iskelet 15 DÖNÜŞ — Tarık'ı da Bahattin kandırmış (kiracı, Tarık'ın arsasını 'satın alan' kişi/aracı); kanca: Bahattin üçüne birden mesaj: 'Arsa ihalesi pazartesi.'
+
+## Bölüm 15 — SEZON 1 FİNALİ "Şapka" (kullanıcı onayı 19.12 23:15; Bölüm 15 'Kurban' iptal, yerine bu)
+~55 sn, 5 sahne. Hook: "Bahattin'in yüzü ilk kez!" Rozet: "SEZON FİNALİ". Kasa 12.910.470'ten.
+1 Ofis: Kiracı "Tarık Bey? Siz burada mısınız?" / Tarık "Arsamı Bahattin adına sen almıştın." / Kiracı "Ben sadece katibim! İhale yarın, Beykoz'da!" — kaçar.
+2 Ofis: Tarık kasketi çıkarır "Bahattin beni de kandırdı. Bu şapkayı bana hatıra bıraktı." / Emre "Abi... sen de mi kurbansın?" / Kerem "O zaman üçümüz birlikte. Önce tapu, sonra duygu." / Emre "Abi bana güven! Zengin alıcıyı ben oynarım!" (ihale başvurusu −25.000)
+3 Beykoz arsası gün batımı: Bahattin arkadan (gri kasket). Emre takım+güneş gözlüğü "Bu arsaya on milyon veriyorum!" / Bahattin "Satıldı!" / Kerem mektup+eski tapuyla "Satamazsın. Gerçek tapu bizde."
+4 Kovalamaca: Pamuk ayağına dolanır, düşer, kasket uçar → YÜZÜ İLK KEZ (~60 yaş, kalın kır bıyık, altın diş). Nermin "Aferin Pamuk'um!" / Bahattin "O tabelada benim adım da vardı!" → eski tabela overlay "AKSOY & BAHATTİN EMLAK" (babanın eski ortağı). Polis sireni.
+5 Ofis önü sabah: yeni tabela "AKSOY KARDEŞLER", tapu üçünün (+7.500.000 → 20.385.470, "HEDEF AŞILDI!"). Kerem "Ofis artık Tarık abide. Ben Selin'le Ankara'ya gidiyorum, Keçiören'de yeni şube!" (Selin = Kerem'in eşi, ilk kez). Emre "Abi, Keçiören'de seni kim tanır?" KANCA mesaj overlay (bilinmeyen numara): "Tebrikler Kerem Bey. Ben de bir Aksoy'um. Ankara'da görüşürüz." Son kart: "SEZON 1 SONU – 2. Sezon: KEÇİÖREN".
+
+# SEZON 2 — "KEÇİÖREN" (10 bölüm, Kerem ile; kullanıcı onayı 19.12 23:17)
+Kerem payıyla (6.795.000 TL) Keçiören'de şube açar; ofis İstanbul'da Tarık'ta. Emre telefonla komik destek ("Abi bana güven!").
+Karakterler: SELİN (Kerem'in eşi, şık, hep telefonda; Kerem'i aldatır — sadece ima: el ele, mesajlar, gizli buluşma; açık sahne YOK). CEM "AKSOY" (Ankara'nın kendinden emin emlakçısı, "uzaktan akraba"; aslında Bahattin'in oğlu). HAYRİ USTA (Keçiörenli çaycı, Kerem'in yardımcısı, komik). Hayri'nin sözleri — kullanıcı: "ara ara hepsini kullansın", dönüşümlü:
+ - "Ben bir şey demiyom ama..." (ipucu vermeden önce, ana söz)
+ - "Çay taze, haber taze!" (kapıdan tepsiyle girerken)
+ - "Keçiören'de yaprak kımıldasa benim haberim olur."
+ - "Demlenmeyen çay da, söylenmeyen laf da insanı yakar!"
+Bölümler (olay → kanca):
+1 Keçiören: varış, harabe ofis, Hayri çayla karşılar → kapıya "Cem Aksoy" imzalı çiçek.
+2 Uzaktan Akraba: Cem ortaklık teklif eder, Kerem "Önce tapu..." → Selin Cem'e "Sonra konuşuruz" der (tanımaması gerekirdi).
+3 İlk Satış: kasa +, Selin her akşam "pilates" → Hayri: "Abi, yengeyi Kızılay'da gördüm... yanında biri vardı."
+4 Pilates: Selin salonda yok; Emre telefonda "dedektif olurum" → Selin'in telefonunda "C.": "Yarın aynı yer ❤️".
+5 Aynı Yer: restoran gözetleme, Emre sürpriz gelip berbat eder → Selin ve Cem el ele.
+6 Yüzleşme Yok: Kerem "önce belge", ortaklık sözleşmesini inceler → tapu Selin'in adına geçiyor.
+7 Tuzak: şirketi alma planı, kasaya büyük darbe → Cem'in cüzdanından gri kasketin aynısı düşer.
+8 Gri Kasket: Tarık Ankara'ya gelir "Bu şapkayı başka biri de taşırdı." → Cem'in nüfus kaydı: soyadı Aksoy değil.
+9 Babasının Oğlu: DÖNÜŞ Cem = Bahattin'in oğlu, intikam için Selin'i kandırdı → Selin ağlayarak arar "Kerem... ben hata yaptım."
+10 Final: Kerem+Hayri+Emre+Tarık Cem'i sahte arsa tuzağıyla düşürür, şirket ve kasa kurtulur; Kerem: "Önce tapu, sonra duygu... duygu artık bitti." → S3 kancası: cezaevinden Bahattin'in mektubu "Oğluma dokunmayın."
+Yayın planı: Final 20.12 17:45; S2 Bölüm 1 ~2-3 gün ara sonrası.
