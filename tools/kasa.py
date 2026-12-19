@@ -132,7 +132,7 @@ def main(src, dst, evp):
             y0 = 560
             d.rectangle([0, y0, W, y0 + h], fill=(0, 0, 0, int(160 * hk_a / 255)))
             for k, l in enumerate(lines):
-                ctext(d, y0 + 30 + 94 * k, l, (255, 215, 0, hk_a), 4, (0, 0, 0, hk_a))
+                ctext(d, y0 + 30 + 94 * k, l, F_HOOK, (255, 215, 0, hk_a), 4, (0, 0, 0, hk_a))
         if end:
             y = 760
             for k, l in enumerate(endc):
