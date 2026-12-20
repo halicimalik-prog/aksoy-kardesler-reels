@@ -129,3 +129,10 @@ Bölümler (olay → kanca):
 9 Babasının Oğlu: DÖNÜŞ Cem = Bahattin'in oğlu, intikam için Selin'i kandırdı → Selin ağlayarak arar "Kerem... ben hata yaptım."
 10 Final: Kerem+Hayri+Emre+Tarık Cem'i sahte arsa tuzağıyla düşürür, şirket ve kasa kurtulur; Kerem: "Önce tapu, sonra duygu... duygu artık bitti." → S3 kancası: cezaevinden Bahattin'in mektubu "Oğluma dokunmayın."
 Yayın planı: Final 20.12 17:45; S2 Bölüm 1 ~2-3 gün ara sonrası.
+## Sezon 2 mekân ve referanslar (20.12, kullanıcı onayı "Çok iyi kanka devam et")
+- Keçiören ofisi: Kalaba Kent Meydanı'nda, vitrinden dev yapay şelale görünür. Ofis görseli Higgsfield fde41eb7-95be-4ce1-823a-7da91617e429.
+- Estergon Kalesi (tepede, teleferik geçer): Selin–Cem gizli buluşma mekânı olarak kullanılacak.
+- Hayri Usta karakter kartı: 59825ea9-80cd-4111-9fa9-53eb26830f63 (zayıf, kanca burun, siyah bıyık, kır yanlar, gri yelek, lacivert önlük, çay tepsisi).
+- Selin yüz referansı (finalden kare): d96531e7-ac41-457f-9219-6b213cceb5a1 (kumral dalgalı uzun saç, krem trençkot, kırmızı ruj, hep telefonda).
+- Bahattin karakter kartı: ff432921-e045-41bf-9418-f8b9bfbc5dbb.
+- S2 kasa: Kerem'in payı 6.795.000 TL ile başlar. Rozet "2. SEZON • B<n>". Dosyalar episodes/016_s2b01_*.json ...
