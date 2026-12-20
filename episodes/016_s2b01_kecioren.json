@@ -1,0 +1,90 @@
+{
+  "id": "016",
+  "no": 16,
+  "sezon": 2,
+  "sezon_bolum": 1,
+  "title": "Keçiören ⛲🏢 | 2. Sezon",
+  "hook": "Kerem Ankara'da yeni şubesini açtı... ama kapıya 'Hoş geldin kuzen — Cem Aksoy' kartlı güller geldi!",
+  "ozet": "Kerem ve Selin, Keçiören Kalaba Kent Meydanı'nda şelale manzaralı ofise gelir: 'İşte Keçiören! Şelale manzaralı ofis!' Selin: 'Kerem... burası mı şube?' Kerem: 'Önce tapu, sonra duygu. Sözleşme temiz.' (ofis kirası + depozito −75.000). Çaycı Hayri Usta: 'Çay taze, haber taze!' ve 'Ben bir şey demiyorum ama... bu dükkânı senden önce biri daha sordu.' Kerem: 'Kim?' Masaya güller gelir; Selin kartı önce kapar. Kart: 'Hoş geldin kuzen... Cem Aksoy.' Hayri: 'Aksoy mu? Senin soyadın da Aksoy değil mi?' Selin telefonunu saklar.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kalaba square waterfall; Kerem and Selin arrive; dusty office",
+      "diyalog": [
+        [
+          "Kerem",
+          "İşte Keçiören! Şelale manzaralı ofis!"
+        ],
+        [
+          "Selin",
+          "Kerem... burası mı şube?"
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu. Sözleşme temiz."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -75.000 TL ofis kirası + depozito"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Hayri Usta bursts in with tea, whispers gossip",
+      "diyalog": [
+        [
+          "Hayri",
+          "Çay taze, haber taze! Ben Hayri, bu meydanın çaycısı."
+        ],
+        [
+          "Hayri",
+          "Ben bir şey demiyorum ama... bu dükkânı senden önce biri daha sordu."
+        ],
+        [
+          "Kerem",
+          "Kim?"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 14,
+      "gorsel_prompt": "Roses with a card; Selin grabs it first; Kerem reads",
+      "diyalog": [
+        [
+          "Kerem",
+          "Hoş geldin kuzen... Cem Aksoy."
+        ],
+        [
+          "Hayri",
+          "Aksoy mu? Senin soyadın da Aksoy değil mi?"
+        ]
+      ],
+      "ekran_yazisi": "Çiçek kartı: Hoş geldin kuzen. — Cem Aksoy"
+    }
+  ],
+  "caption": "2. SEZON BAŞLADI! Keçiören ⛲🏢 | Bölüm 1\n\nKerem, Selin'le Ankara'ya geldi: 'İşte Keçiören! Şelale manzaralı ofis!' 😎\nOfis biraz... tozlu. 🕸️ Selin: 'Kerem... burası mı şube?' 😒\nKerem: 'Önce tapu, sonra duygu. Sözleşme temiz.' (kira + depozito: −75.000 TL 💸)\n\nKapıdan Hayri Usta daldı: 'Çay taze, haber taze!' ☕\nSonra kulağa eğildi: 'Ben bir şey demiyorum ama... bu dükkânı senden önce biri daha sordu.' 👀\n\nMasada kırmızı güller... Selin kartı hemen kaptı. 🌹\nKartta: 'Hoş geldin kuzen... Cem Aksoy.' 😳\nHayri: 'Aksoy mu? Senin soyadın da Aksoy değil mi?'\n\nSence Cem Aksoy kim? Selin neden telaşlandı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: İşyeri kiralarken sözleşmeyi yazılı yapın, depozitoyu banka üzerinden ödeyin ve mal sahibinin tapudaki adını kontrol edin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#kecioren",
+    "#ankara",
+    "#kalaba",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 6795000,
+    "sonra": 6720000
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/f8313f38-9632-49c9-8188-1fba2d5d8a92.mp4"
+}

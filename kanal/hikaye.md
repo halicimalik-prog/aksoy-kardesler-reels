@@ -136,3 +136,8 @@ Yayın planı: Final 20.12 17:45; S2 Bölüm 1 ~2-3 gün ara sonrası.
 - Selin yüz referansı (finalden kare): d96531e7-ac41-457f-9219-6b213cceb5a1 (kumral dalgalı uzun saç, krem trençkot, kırmızı ruj, hep telefonda).
 - Bahattin karakter kartı: ff432921-e045-41bf-9418-f8b9bfbc5dbb.
 - S2 kasa: Kerem'in payı 6.795.000 TL ile başlar. Rozet "2. SEZON • B<n>". Dosyalar episodes/016_s2b01_*.json ...
+
+## S2 Bölüm 1 (no 16; 20.12 üretildi, 21.12 yayında) 'Keçiören' — ÖZET
+Kalaba Kent Meydanı (şelale). Kerem: 'İşte Keçiören! Şelale manzaralı ofis!' Selin: 'Kerem... burası mı şube?' Kerem: 'Önce tapu, sonra duygu. Sözleşme temiz.' (−75.000 → 6.720.000). Hayri: 'Çay taze, haber taze! Ben Hayri, bu meydanın çaycısı.' / 'Ben bir şey demiyorum ama... bu dükkânı senden önce biri daha sordu.' Kerem: 'Kim?' Güller + kart (overlay): 'Hoş geldin kuzen. — Cem Aksoy'. Selin kartı önce kapar, telefonunu saklar. Hayri: 'Aksoy mu? Senin soyadın da Aksoy değil mi?'
+NOT: Seed ses modeli 'demiyom'u standart 'demiyorum' diye okuyor; altyazı sese uyduruldu. Son kart artık 2.6 sn donmuş kare eklenerek son repliğin ÜSTÜNE binmeden gösteriliyor (video ~35.8 sn).
+Bölüm 2 'Uzak Akraba' buradan: Cem Aksoy ofise gelir (yeni karakter kartı gerekli), ortaklık teklif eder; kanca: Selin Cem'e 'Sonra konuşuruz' der.
