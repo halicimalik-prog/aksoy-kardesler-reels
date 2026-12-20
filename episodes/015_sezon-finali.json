@@ -1,0 +1,120 @@
+{
+  "id": "015",
+  "no": 15,
+  "title": "Sezon Finali: Şapka 🧢🏁",
+  "hook": "Bahattin'in yüzü ilk kez görünüyor... ve sezonun son sürprizi: 'Ben de bir Aksoy'um.'",
+  "ozet": "Tarık kiracıyla yüzleşir; kiracı 'Ben sadece katibim! İhale yarın, Beykoz'da!' deyip kaçar. Tarık: 'Bahattin beni de kandırdı.' Üç kardeş birleşir (ihale teminatı −25.000). Beykoz'da Emre sahte zengin alıcı; Bahattin 'Satıldı!' der, Kerem: 'Satamazsın. Gerçek tapu bizde.' Pamuk Bahattin'i düşürür, YÜZÜ İLK KEZ görünür: 'O tabelada benim adım da vardı!' (AKSOY & BAHATTİN EMLAK). Tapu üç kardeşe geçer (+7.500.000 → 20.385.470, HEDEF AŞILDI). Kerem Selin'le Ankara'ya gidiyor. Mesaj: 'Tebrikler Kerem Bey. Ben de bir Aksoy'um.'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Tarık confronts the tenant, who blurts and runs out",
+      "diyalog": [
+        [
+          "Tarık",
+          "Arsamı Bahattin adına sen almıştın."
+        ],
+        [
+          "Kiracı",
+          "Ben sadece katibim! İhale yarın, Beykoz'da!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Tarık with the grey cap; brothers unite",
+      "diyalog": [
+        [
+          "Tarık",
+          "Bahattin beni de kandırdı. Bu şapkayı bana hatıra bıraktı."
+        ],
+        [
+          "Kerem",
+          "O zaman üçümüz birlikte. Önce tapu, sonra duygu."
+        ],
+        [
+          "Emre",
+          "Abi bana güven! Zengin alıcıyı ben oynarım!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Beykoz land auction at sunset; Bahattin from behind",
+      "diyalog": [
+        [
+          "Emre",
+          "Bu arsaya on milyon veriyorum!"
+        ],
+        [
+          "Bahattin",
+          "Satıldı!"
+        ],
+        [
+          "Kerem",
+          "Satamazsın. Gerçek tapu bizde."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -25.000 TL ihale teminatı"
+    },
+    {
+      "n": 4,
+      "sure_sn": 11,
+      "gorsel_prompt": "Pamuk trips Bahattin; his face revealed; Nermin",
+      "diyalog": [
+        [
+          "Nermin",
+          "Aferin Pamuk'um!"
+        ],
+        [
+          "Bahattin",
+          "O tabelada benim adım da vardı!"
+        ]
+      ],
+      "ekran_yazisi": "Eski tabela: AKSOY & BAHATTİN EMLAK"
+    },
+    {
+      "n": 5,
+      "sure_sn": 14,
+      "gorsel_prompt": "New sign, Kerem and Selin leaving for Ankara; mysterious message",
+      "diyalog": [
+        [
+          "Kerem",
+          "Ofis artık Tarık abide. Ben Selin'le Ankara'ya gidiyorum!"
+        ],
+        [
+          "Emre",
+          "Abi, Keçiören'de seni kim tanır?"
+        ]
+      ],
+      "ekran_yazisi": "+7.500.000 TL | HEDEF 20.000.000 TL AŞILDI! | Bilinmeyen numara: Tebrikler Kerem Bey. Ben de bir Aksoy'um."
+    }
+  ],
+  "caption": "SEZON FİNALİ: Şapka 🧢🏁 | Bölüm 15\n\nKiracı itiraf etti: 'Ben sadece katibim! İhale yarın, Beykoz'da!' 😱\nTarık kasketi çıkardı: 'Bahattin beni de kandırdı.' 💔\nKerem: 'O zaman üçümüz birlikte. Önce tapu, sonra duygu.' 🤝\n\nBeykoz'da ihale... Emre plastik zinciriyle 'zengin alıcı' 😎\nBahattin: 'Satıldı!' — Kerem: 'Satamazsın. Gerçek tapu bizde.' 📜\n\nVe Pamuk sahnede! 🐈 Bahattin düştü, kasketi uçtu...\nYÜZÜ İLK KEZ GÖRÜNDÜ! 👀 'O tabelada benim adım da vardı!'\n\nTapu üç kardeşin! +7.500.000 TL 💰 HEDEF 20.000.000 TL AŞILDI! 🎉\nKerem Selin'le Ankara'ya, Keçiören'e gidiyor... ama telefona gelen mesaj:\n'Tebrikler Kerem Bey. Ben de bir Aksoy'um.' 📱\n\nSence bu gizemli Aksoy kim? 👇 Yorumlara yaz!\n📌 2. Sezon: KEÇİÖREN — çok yakında!\n\n💡 Kerem'in kuralı: Arsa ve miras işlemlerinde tapu kaydını ve vekâletleri mutlaka resmi kurumdan doğrulayın.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#sezonfinali",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#tapu",
+    "#arsa",
+    "#gayrimenkul",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 12910470,
+    "sonra": 20385470
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/8eac651d-34e3-4d1f-b5b4-a40e97fd637d.mp4"
+}
