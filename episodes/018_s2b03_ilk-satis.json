@@ -1,0 +1,78 @@
+{
+  "id": "018",
+  "no": 18,
+  "sezon": 2,
+  "sezon_bolum": 3,
+  "title": "İlk Satış 🔑📱 | 2. Sezon",
+  "hook": "Kerem ilk satışını yaptı... ama gece Selin'in telefonuna 'Gelmezsen bilirsin' mesajı geldi!",
+  "ozet": "Yaşlı bir hanım dairesinin anahtarını alır: 'Anahtarlar bende! Allah razı olsun Kerem Bey!' Kerem: 'Önce tapu, sonra duygu. Hayırlı olsun!' (ilk satış komisyonu +160.000 → 6.879.820). Akşam Selin'in telefonu durmadan çalar; mesaj 'C.': 'Bu akşam görüşeceğiz. Gelmezsen bilirsin.' Kerem: 'Selin, kim arıyor bu saatte?' Selin: 'Pilates hocam... ben çıkıyorum.' Ertesi sabah Hayri: 'Ben bir şey demiyorum ama... dün akşam yengeyi Kızılay'da gördüm. O kıvırcık adam kolundan çekiyordu.' Kerem donup kalır.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem hands keys to a cheerful old lady buyer; Hayri claps",
+      "diyalog": [
+        [
+          "Alıcı",
+          "Anahtarlar bende! Allah razı olsun Kerem Bey!"
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu. Hayırlı olsun!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: +160.000 TL ilk satış komisyonu"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Evening; Selin's phone buzzes, she hides it and rushes out",
+      "diyalog": [
+        [
+          "Kerem",
+          "Selin, kim arıyor bu saatte?"
+        ],
+        [
+          "Selin",
+          "Pilates hocam... ben çıkıyorum."
+        ]
+      ],
+      "ekran_yazisi": "Yeni mesaj - C.: Bu akşam görüşeceğiz. Gelmezsen bilirsin."
+    },
+    {
+      "n": 3,
+      "sure_sn": 14,
+      "gorsel_prompt": "Hayri whispers to Kerem; Kerem freezes",
+      "diyalog": [
+        [
+          "Hayri",
+          "Ben bir şey demiyorum ama... dün akşam yengeyi Kızılay'da gördüm. O kıvırcık adam kolundan çekiyordu."
+        ]
+      ],
+      "ekran_yazisi": ""
+    }
+  ],
+  "caption": "İlk Satış 🔑📱 | 2. Sezon Bölüm 3\n\nKeçiören şubesinin ilk satışı! 🎉\nAlıcı teyze: 'Anahtarlar bende! Allah razı olsun Kerem Bey!' 🥹\nKerem: 'Önce tapu, sonra duygu. Hayırlı olsun!' (komisyon: +160.000 TL 💰)\n\nAma akşam Selin'in telefonu susmadı... 📱\nEkranda: 'Bu akşam görüşeceğiz. Gelmezsen bilirsin.' 😨\nKerem: 'Selin, kim arıyor bu saatte?'\nSelin: 'Pilates hocam... ben çıkıyorum.' 🏃‍♀️\n\nErtesi sabah Hayri Usta çayı bıraktı, fısıldadı:\n'Ben bir şey demiyorum ama... dün akşam yengeyi Kızılay'da gördüm. O kıvırcık adam kolundan çekiyordu.' 😳\n\nSence Selin'i kim, neden zorluyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Satışta tapu devrini mutlaka tapu müdürlüğünde yapın, ödemeyi banka üzerinden ve açıklamalı gönderin.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#kecioren",
+    "#ankara",
+    "#kizilay",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 6719820,
+    "sonra": 6879820
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/db2c7714-747b-4fe0-bd65-ffca421381a0.mp4"
+}
