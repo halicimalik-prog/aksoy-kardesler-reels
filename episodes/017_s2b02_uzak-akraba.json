@@ -1,0 +1,82 @@
+{
+  "id": "017",
+  "no": 17,
+  "sezon": 2,
+  "sezon_bolum": 2,
+  "title": "Uzak Akraba 🧥🤝 | 2. Sezon",
+  "hook": "Kendini 'kuzen' diye tanıtan Cem Aksoy ortaklık teklif etti... ve Selin'e 'Sonra konuşuruz' dedirtti!",
+  "ozet": "Cem Aksoy ofise girer: 'Kuzen! Ben Cem. Cem Aksoy.' Kerem: 'Aileyi iyi tanırım... seni hiç duymadım.' Cem: 'Keçiören'i ben bilirim, sermaye sende. Yarı yarıya ortak olalım.' Kerem: 'Önce tapu, sonra duygu.' (Hayri'nin çay hesabı −180). Hayri: 'Keçiören'de yaprak kımıldasa benim haberim olur... bu adamı hiç görmedim!' Kapıda Cem ile Selin karşılaşır; Selin fısıldar: 'Sonra konuşuruz.' Cem dışarıdan göz kırpar.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Cem bursts in; Kerem shakes his hand suspiciously",
+      "diyalog": [
+        [
+          "Cem",
+          "Kuzen! Ben Cem. Cem Aksoy."
+        ],
+        [
+          "Kerem",
+          "Aileyi iyi tanırım... seni hiç duymadım."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Cem offers a partnership; Kerem refuses; Hayri enters with tea",
+      "diyalog": [
+        [
+          "Cem",
+          "Keçiören'i ben bilirim, sermaye sende. Yarı yarıya ortak olalım."
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra duygu."
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -180 TL çay hesabı"
+    },
+    {
+      "n": 3,
+      "sure_sn": 14,
+      "gorsel_prompt": "Hayri whispers; Selin and Cem whisper at the door; Cem winks",
+      "diyalog": [
+        [
+          "Hayri",
+          "Keçiören'de yaprak kımıldasa benim haberim olur... bu adamı hiç görmedim!"
+        ],
+        [
+          "Selin",
+          "Sonra konuşuruz."
+        ]
+      ],
+      "ekran_yazisi": ""
+    }
+  ],
+  "caption": "Uzak Akraba 🧥🤝 | 2. Sezon Bölüm 2\n\nKapı açıldı, deve tüyü paltolu bir adam kollarını açtı: 'Kuzen! Ben Cem. Cem Aksoy.' 😁\nKerem elini sıktı ama gözünü kısmadan değil: 'Aileyi iyi tanırım... seni hiç duymadım.' 🤨\n\nCem masaya bir dosya bıraktı: 'Keçiören'i ben bilirim, sermaye sende. Yarı yarıya ortak olalım.' 💼\nKerem: 'Önce tapu, sonra duygu.' 📜\n\nHayri Usta çayları getirdi (hesap: −180 TL ☕💸) ve fısıldadı:\n'Keçiören'de yaprak kımıldasa benim haberim olur... bu adamı hiç görmedim!' 👀\n\nCem çıkarken kapıda Selin'le karşılaştı. Selin'in fısıltısı:\n'Sonra konuşuruz.' 😳\n\nSence Selin, Cem'i nereden tanıyor? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Ortaklık teklifinde önce ticaret sicilini, vergi levhasını ve şirket evraklarını görün; 'akrabayız' demek sözleşme yerine geçmez.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#kecioren",
+    "#ankara",
+    "#kalaba",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 6720000,
+    "sonra": 6719820
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/4a13c64f-60b7-4f29-85df-a816d21bf78e.mp4"
+}
