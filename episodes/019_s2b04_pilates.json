@@ -1,0 +1,78 @@
+{
+  "id": "019",
+  "no": 19,
+  "sezon": 2,
+  "sezon_bolum": 4,
+  "title": "Pilates 🧘‍♀️🔍 | 2. Sezon",
+  "hook": "Kerem çiçekle pilates salonuna sürpriz yaptı... salon bomboş! Gece Selin'in telefonuna yine 'C.' yazdı.",
+  "ozet": "Kerem çiçeklerle pilates salonuna gelir; salon bomboş (çiçek −850). Telefonda: 'Emre, Selin pilatese gelmemiş... salon bomboş!' Emre büyüteçle: 'Abi bana güven! Ben dedektif olurum!' — çayı devirir: 'Eyvah, çay!' Gece ofiste Selin'in telefonu yanar: 'C.: Yarın aynı yer. Gelmezsen bilirsin.' Kerem: 'Kim bu C.?' İçeriden Selin: 'Kerem? Telefonumu gördün mü?'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem with flowers in an empty pilates studio, calls Emre",
+      "diyalog": [
+        [
+          "Kerem",
+          "Emre, Selin pilatese gelmemiş... salon bomboş!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -850 TL sürpriz çiçek"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Emre with a magnifying glass spills tea",
+      "diyalog": [
+        [
+          "Emre",
+          "Abi bana güven! Ben dedektif olurum!"
+        ],
+        [
+          "Emre",
+          "Eyvah, çay!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 14,
+      "gorsel_prompt": "Night office; Selin's phone lights up; Kerem reads; Selin calls from inside",
+      "diyalog": [
+        [
+          "Kerem",
+          "Kim bu C.?"
+        ],
+        [
+          "Selin",
+          "Kerem? Telefonumu gördün mü?"
+        ]
+      ],
+      "ekran_yazisi": "Yeni mesaj - C.: Yarın aynı yer. Gelmezsen bilirsin."
+    }
+  ],
+  "caption": "Pilates 🧘‍♀️🔍 | 2. Sezon Bölüm 4\n\nKerem elinde çiçeklerle pilates salonuna sürprize gitti... 💐\nSalon bomboş! (çiçek: −850 TL, boşa gitti 💸)\nKerem telefonda: 'Emre, Selin pilatese gelmemiş... salon bomboş!' 😟\n\nEmre büyütecini kaptı: 'Abi bana güven! Ben dedektif olurum!' 🔍\n...ve çayı masaya devirdi. 'Eyvah, çay!' ☕🤦\n\nGece ofiste Selin'in telefonu yandı:\n'C.: Yarın aynı yer. Gelmezsen bilirsin.' 📱😨\nKerem: 'Kim bu C.?'\nİçeriden Selin'in sesi: 'Kerem? Telefonumu gördün mü?' 😳\n\nSence Kerem telefonu geri bırakmalı mı, yoksa Selin'e sormalı mı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: Şüphelendiğin bir konuda önce sakin kal, bilgi topla; aceleyle verilen karar en pahalı karardır.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#kecioren",
+    "#ankara",
+    "#pilates",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet",
+    "#yapayzeka"
+  ],
+  "kasa": {
+    "once": 6879820,
+    "sonra": 6878970
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/393b6224-cabf-49e9-b9ce-e60039456d2a.mp4"
+}

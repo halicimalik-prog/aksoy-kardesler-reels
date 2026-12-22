@@ -155,3 +155,7 @@ Bölüm 3 'İlk Satış' buradan: ilk satış (kasa +), Selin her akşam 'pilate
 ## S2 Bölüm 3 (no 18; 21.12 üretildi, 23.12 yayında) 'İlk Satış' — ÖZET
 Yaşlı alıcı hanım (gümüş küt saç, kırmızı yuvarlak gözlük, yeşil palto, mor atkı): 'Anahtarlar bende! Allah razı olsun Kerem Bey!' Kerem: 'Önce tapu, sonra duygu. Hayırlı olsun!' (+160.000 → 6.879.820). Akşam Selin'e 'C.'den mesaj (overlay): 'Bu akşam görüşeceğiz. Gelmezsen bilirsin.' Kerem: 'Selin, kim arıyor bu saatte?' Selin: 'Pilates hocam... ben çıkıyorum.' Sabah Hayri: 'Ben bir şey demiyorum ama... dün akşam yengeyi Kızılay'da gördüm. O kıvırcık adam kolundan çekiyordu.' Kerem donar.
 Bölüm 4 'Pilates' buradan (22.12 rutini üretecek).
+
+## S2 Bölüm 4 (no 19; 22.12 üretildi, 24.12 yayında) 'Pilates' — ÖZET
+Kerem çiçekle boş pilates salonunda (−850 → 6.878.970): 'Emre, Selin pilatese gelmemiş... salon bomboş!' Emre (İstanbul ofisi, büyüteç): 'Abi bana güven! Ben dedektif olurum!' / çayı devirir: 'Eyvah, çay!' Gece Keçiören ofisi: Selin'in telefonu 'C.: Yarın aynı yer. Gelmezsen bilirsin.' Kerem: 'Kim bu C.?' Selin (içeriden, görünmez): 'Kerem? Telefonumu gördün mü?'
+Bölüm 5 (kullanıcı 22.12 fikri): Yenimahalle'de daire satışı + Togg T10F takası (aşağıda).
