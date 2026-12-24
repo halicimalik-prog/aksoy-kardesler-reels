@@ -1,0 +1,82 @@
+{
+  "id": "021",
+  "no": 21,
+  "sezon": 2,
+  "sezon_bolum": 6,
+  "title": "Yüzleşme Yok 📄✍️ | 2. Sezon",
+  "hook": "Selin 'acil' dedi, ortaklık sözleşmesini önüne koydu... Kerem önce okudu: ofisin tapusu Selin'in adına geçiyor!",
+  "ozet": "Sabah Hayri çayla gelir: 'Çay taze, haber taze! Abi, sen dün gece hiç uyumamışsın gibisin.' Kerem zorla gülümser: 'Her şey yolunda, Hayri. Çok güzel bir gün!' (çay + simit −120 → 5.358.850). Selin gergin, elinde dosya: 'Kerem... şu ortaklık sözleşmesine imzalar mısın? Acil.' Telefonuna C.'den mesaj: 'İmzalattın mı? Akşama kadar süren var.' Kerem kalemi kapatır: 'Önce belge, sonra imza. Bir okuyayım.' Hayri omzunun üstünden: 'Ben bir şey demiyorum ama... bu kâğıtta senin adın yok abi.' Kerem: 'Ofisin tapusu... Selin'in adına geçiyor.' (Madde 4)",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Morning office, Hayri brings tea, Kerem forces a cheerful smile",
+      "diyalog": [
+        [
+          "Hayri",
+          "Çay taze, haber taze! Abi, sen dün gece hiç uyumamışsın gibisin."
+        ],
+        [
+          "Kerem",
+          "Her şey yolunda, Hayri. Çok güzel bir gün!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -120 TL çay + simit"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Nervous Selin puts a contract folder on the desk; Kerem caps his pen",
+      "diyalog": [
+        [
+          "Selin",
+          "Kerem... şu ortaklık sözleşmesine imzalar mısın? Acil."
+        ],
+        [
+          "Kerem",
+          "Önce belge, sonra imza. Bir okuyayım."
+        ]
+      ],
+      "ekran_yazisi": "Yeni mesaj - C.: İmzalattın mı? Akşama kadar süren var."
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem reads the contract, Hayri peeks over his shoulder; Kerem's face falls",
+      "diyalog": [
+        [
+          "Hayri",
+          "Ben bir şey demiyorum ama... bu kâğıtta senin adın yok abi."
+        ],
+        [
+          "Kerem",
+          "Ofisin tapusu... Selin'in adına geçiyor."
+        ]
+      ],
+      "ekran_yazisi": "ORTAKLIK SÖZLEŞMESİ - Madde 4: Ofisin tapusu SELİN adına devredilir."
+    }
+  ],
+  "caption": "Yüzleşme Yok 📄✍️ | 2. Sezon Bölüm 6\n\nDün gece otoparkta gördüklerinden sonra Kerem hiçbir şey olmamış gibi davranıyor... 😶\nHayri: 'Çay taze, haber taze! Abi, sen dün gece hiç uyumamışsın gibisin.' ☕\nKerem: 'Her şey yolunda, Hayri. Çok güzel bir gün!' 😁 (çay + simit: −120 TL)\n\nSonra Selin geldi, elinde bir dosya:\n'Kerem... şu ortaklık sözleşmesine imzalar mısın? Acil.' 📁😰\nTelefonunda C.'den mesaj: 'İmzalattın mı? Akşama kadar süren var.' 📱\n\nKerem kalemi kapattı: 'Önce belge, sonra imza. Bir okuyayım.' 🖊️\nHayri omzunun üstünden: 'Ben bir şey demiyorum ama... bu kâğıtta senin adın yok abi.' 👀\nMadde 4: Ofisin tapusu SELİN'in adına geçiyor! 😱\n\nSence Kerem şimdi ne yapmalı? Selin'e mi sormalı, yoksa sessizce oyunu mu oynamalı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te\n\n💡 Kerem'in kuralı: 'Acil' denilen hiçbir sözleşmeyi okumadan imzalamayın. Tapu devri, ortaklık payı ve yetki maddelerine özellikle bakın; gerekirse bir hukukçuya danışın.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#kecioren",
+    "#ankara",
+    "#sozlesme",
+    "#tapu",
+    "#emlak",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#gizem",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet"
+  ],
+  "kasa": {
+    "once": 5358970,
+    "sonra": 5358850
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/2ab7f667-4e73-426a-957f-3089d7f6adbf.mp4"
+}
