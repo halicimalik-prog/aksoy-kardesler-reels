@@ -176,3 +176,10 @@ Bölüm 7 'Tuzak' (plan): Kerem imzalamaz ama Selin'e de belli etmez; Cem baskı
 ## YENİ MEKÂN KURALI (kullanıcı 25.12 10:21) — B7'den itibaren
 Sahneler İÇERİDE ÇEKİLMEZ. Ofisin DIŞI: tabelada üstte "AKSOY KARDEŞLER", altta "EmlakPrime"; önünde kaldırımda yuvarlak ahşap masa + 2 sandalye (çay bardakları), kaldırım kenarında kırmızı Togg görünür; arkada Kalaba Meydanı şelalesi. Amaç: izleyici tabelayı görüp merak etsin.
 Referans görsel (9:16, yazılar doğru): Higgsfield 67f08628-d59b-448f-aa81-5587e11ff5dd. Klip 1'de bu görseli start_image olarak kullan (tabela ilk karede birebir doğru), kamera ilk 2-3 sn sabit geniş plan; diğer kliplerde image_reference. Her klipte tabela yazısını karelerden kontrol et (bozulursa tabela bölgesine referanstan yama/overlay ya da tabelayı kadraj dışına al). Karakterler masada oturup çay içerken konuşur; Togg kadrajda.
+
+## KOMEDİ KURALI (kullanıcı 25.12 10:37): "Sahnelere komik konuşmalar ekle" — her bölümde gerilimin yanında en az 2 komik replik (Hayri'nin sözleri, Cem'in bedavacılığı, Emre'nin sakarlığı, Togg şakaları).
+## S2 Bölüm 7 'Tuzak' — SENARYO (25.12 sabah taslağı; 18:10 rutininde üretilecek, dış mekân: tabela önündeki masa + Togg)
+Klip 1 (sabah, kaldırımdaki masa): Hayri önlüğüyle Togg'u parlatıyor: 'Abi, bu Togg'u silmeden çayım boğazımdan geçmiyor!' Kerem masada: 'Hayri, önce bardakları sil, sonra arabayı!'
+Klip 2: Cem davetsiz gelip Kerem'in sandalyesine oturur, Kerem'in çayını içer: 'Hayri, bana iki tost bir çay... hesap kuzenden!' (kasa −150) Hayri Cem'e ters ters bakar: 'Demlenmeyen çay da, söylenmeyen laf da insanı yakar!'
+Klip 3: Kerem'in telefonuna bildirim (kart): 'Şirket hesabından 1.000.000 TL çekildi. İşlemi yapan: Selin' (kasa −1.000.000). Kerem: 'Bir milyon... Selin mi çekti?' Cem sırıtarak kalkar, cebinden GRİ KASKET kaldırıma düşer (S1'deki kasketin aynısı). Hayri: 'Abi... bu kasketi ben bir yerden tanıyorum.' Kerem donar.
+Kasa: 5.358.850 −150 −1.000.000 = 4.358.700. Kanca: gri kasket. Hook yazısı: 'Hesap kuzenden!'
