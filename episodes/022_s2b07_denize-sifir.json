@@ -1,0 +1,110 @@
+{
+  "id": "022",
+  "no": 22,
+  "sezon": 2,
+  "sezon_bolum": 7,
+  "title": "Denize Sıfır 🌊☕ | 2. Sezon",
+  "hook": "Keçiören'de denize sıfır daire! Kerem ilan sahibini aradı... adam terledi. Cem ise hesabı kuzene yıkmaya çalıştı.",
+  "ozet": "Tabelanın önündeki masada Hayri ilan okur: 'Satılık daire... denize sıfır! Keçiören'de!' Kerem: 'Hayri, Keçiören'de deniz mi var?' Hayri: 'Yağmur yağınca var abi!' (iki çay −40). Kerem ilanı arar: 'Merhaba, ilanınız için aradım. Uygun görürseniz mülkünüzü biz satabiliriz.' Ev sahibi kekeler: 'Ş-şey Kerem Bey... deniz değil de... bodrumun su basıyor.' Kerem: 'Önce tapu, sonra deniz!' İkinci arama: teyze 'Ay evladım, sesin çok güven verdi... ilan senin!' Hayri: 'Çay taze, haber taze... portföy de taze!' Cem gelir, Kerem'in çayını kapar: 'Hayri, bana iki tost bir çay... hesap kuzenden!' Kerem: 'Hayri, Cem Bey'in hesabını ayrı yaz... dünküler de dahil!' Cem söylenerek giderken cebinden gri kasket düşer; Kerem kasketi alır.",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Outside the shop under the AKSOY KARDEŞLER / EmlakPrime sign: Hayri reads a funny listing",
+      "diyalog": [
+        [
+          "Hayri",
+          "Satılık daire... denize sıfır! Keçiören'de!"
+        ],
+        [
+          "Kerem",
+          "Hayri, Keçiören'de deniz mi var?"
+        ],
+        [
+          "Hayri",
+          "Yağmur yağınca var abi!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -40 TL iki çay"
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem calls the listing on speaker; nervous owner",
+      "diyalog": [
+        [
+          "Kerem",
+          "Merhaba, ilanınız için aradım. Uygun görürseniz mülkünüzü biz satabiliriz."
+        ],
+        [
+          "Ev sahibi (telefon)",
+          "Ş-şey Kerem Bey... deniz değil de... bodrumun su basıyor."
+        ],
+        [
+          "Kerem",
+          "Önce tapu, sonra deniz!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Second call, sweet old lady gives the listing; Hayri cheers",
+      "diyalog": [
+        [
+          "Kerem",
+          "İyi günler, uygun görürseniz mülkünüzü biz satabiliriz."
+        ],
+        [
+          "Teyze (telefon)",
+          "Ay evladım, sesin çok güven verdi... ilan senin!"
+        ],
+        [
+          "Hayri",
+          "Çay taze, haber taze... portföy de taze!"
+        ]
+      ],
+      "ekran_yazisi": "İlan: Satılık 3+1, metroya 5 dk* (*koşarak) | +1 portföy"
+    },
+    {
+      "n": 4,
+      "sure_sn": 11,
+      "gorsel_prompt": "Cem grabs Kerem's tea, Kerem checkmates him; grey cap falls",
+      "diyalog": [
+        [
+          "Cem",
+          "Hayri, bana iki tost bir çay... hesap kuzenden!"
+        ],
+        [
+          "Kerem",
+          "Hayri, Cem Bey'in hesabını ayrı yaz... dünküler de dahil!"
+        ]
+      ],
+      "ekran_yazisi": "Devamı yarın — TAKİP ET!"
+    }
+  ],
+  "caption": "Denize Sıfır 🌊☕ | 2. Sezon Bölüm 7\n\nAksoy Kardeşler – EmlakPrime'ın önünde sabah çayı ☕\nHayri ilanı okudu: 'Satılık daire... denize sıfır! Keçiören'de!' 🌊\nKerem: 'Hayri, Keçiören'de deniz mi var?'\nHayri: 'Yağmur yağınca var abi!' 🌧️😂\n\nKerem ilan sahibini aradı: 'Uygun görürseniz mülkünüzü biz satabiliriz.' 📞\nEv sahibi terledi: 'Ş-şey... deniz değil de... bodrumun su basıyor.' 😅\nKerem: 'Önce tapu, sonra deniz!'\n\nİkinci arama: 'Ay evladım, sesin çok güven verdi... ilan senin!' 👵❤️\nHayri: 'Çay taze, haber taze... portföy de taze!' 🫖\n\nSonra Cem geldi, Kerem'in çayını kaptı: 'Hesap kuzenden!' 😏\nKerem: 'Hayri, Cem Bey'in hesabını ayrı yaz... dünküler de dahil!' ♟️ Şah mat.\nCem giderken cebinden bir şey düştü... gri bir kasket. 🧢👀\n\nSen hiç 'denize sıfır' yazıp denizi olmayan ilan gördün mü? 👇 En komik ilanı yorumlara yaz!\n📌 Devamı yarın 17:45'te — kaçırmamak için takip et!\n\n💡 Kerem'in kuralı: İlandaki 'denize sıfır', 'metroya 5 dakika' gibi ifadeleri yerinde kontrol edin; bodrum ve çatıda su izi, rutubet ve tapu kaydına mutlaka bakın.\n\nKurgusal bir komedi serisidir; yatırım tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlakprime",
+    "#kecioren",
+    "#ankara",
+    "#emlak",
+    "#emlakci",
+    "#satilikdaire",
+    "#komedi",
+    "#mizah",
+    "#togg",
+    "#2sezon",
+    "#animasyon",
+    "#dizi",
+    "#reels",
+    "#kesfet"
+  ],
+  "kasa": {
+    "once": 5358850,
+    "sonra": 5358810
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/a2c41406-5293-4a55-aee4-7c54b0aaabf2.mp4"
+}
