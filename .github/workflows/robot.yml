@@ -1,6 +1,6 @@
 name: Robot
 
-# Tek dosyada tüm iş akışları. Görevler: kurulum, test, hazirla, paylas, nabiz, token-yenile
+# Tek dosyada tüm iş akışları. Görevler: kurulum, test, hazirla, paylas, nabiz, token-yenile, rapor
 run-name: ${{ (github.event_name == 'workflow_dispatch' && inputs.gorev) || (github.event_name == 'push' && 'kurulum-hazirla') || (github.event.schedule == '11,41 * * * *' && 'nabiz') || (github.event.schedule == '17 5 1,15 * *' && 'token-yenile') || 'paylas' }}
 
 on:
@@ -18,7 +18,7 @@ on:
       gorev:
         description: "Ne yapılsın?"
         type: choice
-        options: [test, paylas, hazirla, nabiz, kurulum, token-yenile]
+        options: [test, paylas, hazirla, nabiz, kurulum, token-yenile, rapor]
         default: test
       zorla:
         description: "paylas: vakte bakmadan hemen paylaş"
@@ -487,6 +487,9 @@ jobs:
       - name: Yeni videoyu hazırlat
         if: always()
         run: gh workflow run robot.yml -f gorev=hazirla || true
+      - name: İstatistik raporunu güncellet
+        if: always()
+        run: gh workflow run robot.yml -f gorev=rapor || true
 
   nabiz:
     if: ${{ ((github.event_name == 'workflow_dispatch' && inputs.gorev) || (github.event_name == 'push' && 'kurulum-hazirla') || (github.event.schedule == '11,41 * * * *' && 'nabiz') || (github.event.schedule == '17 5 1,15 * *' && 'token-yenile') || 'paylas') == 'nabiz' }}
@@ -529,3 +532,29 @@ jobs:
           YENI=$(python3 publisher.py yenile | tail -n 1)
           printf '%s' "$YENI" | gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY"
           echo "IG_ACCESS_TOKEN yenilendi."
+
+  rapor:
+    if: ${{ ((github.event_name == 'workflow_dispatch' && inputs.gorev) || (github.event_name == 'push' && 'kurulum-hazirla') || (github.event.schedule == '11,41 * * * *' && 'nabiz') || (github.event.schedule == '17 5 1,15 * *' && 'token-yenile') || 'paylas') == 'rapor' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: rapor
+      cancel-in-progress: false
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Takipçi ve bölüm istatistikleri (yalnızca okur)
+        run: python3 rapor.py
+      - name: Raporu commit'le
+        run: |
+          git config user.name "emlak-robot"
+          git config user.email "emlak-robot@users.noreply.github.com"
+          git add state/rapor.json
+          git commit -m "Rapor: $(date -u +%Y-%m-%d)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 5
+          done
+          exit 1
