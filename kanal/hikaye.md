@@ -178,8 +178,13 @@ Sahneler İÇERİDE ÇEKİLMEZ. Ofisin DIŞI: tabelada üstte "AKSOY KARDEŞLER"
 Referans görsel (9:16, yazılar doğru): Higgsfield 67f08628-d59b-448f-aa81-5587e11ff5dd. Klip 1'de bu görseli start_image olarak kullan (tabela ilk karede birebir doğru), kamera ilk 2-3 sn sabit geniş plan; diğer kliplerde image_reference. Her klipte tabela yazısını karelerden kontrol et (bozulursa tabela bölgesine referanstan yama/overlay ya da tabelayı kadraj dışına al). Karakterler masada oturup çay içerken konuşur; Togg kadrajda.
 
 ## KOMEDİ KURALI (kullanıcı 25.12 10:37): "Sahnelere komik konuşmalar ekle" — her bölümde gerilimin yanında en az 2 komik replik (Hayri'nin sözleri, Cem'in bedavacılığı, Emre'nin sakarlığı, Togg şakaları).
-## S2 Bölüm 7 'Tuzak' — SENARYO (25.12 sabah taslağı; 18:10 rutininde üretilecek, dış mekân: tabela önündeki masa + Togg)
-Klip 1 (sabah, kaldırımdaki masa): Hayri önlüğüyle Togg'u parlatıyor: 'Abi, bu Togg'u silmeden çayım boğazımdan geçmiyor!' Kerem masada: 'Hayri, önce bardakları sil, sonra arabayı!'
-Klip 2: Cem davetsiz gelip Kerem'in sandalyesine oturur, Kerem'in çayını içer: 'Hayri, bana iki tost bir çay... hesap kuzenden!' (kasa −150) Hayri Cem'e ters ters bakar: 'Demlenmeyen çay da, söylenmeyen laf da insanı yakar!'
-Klip 3: Kerem'in telefonuna bildirim (kart): 'Şirket hesabından 1.000.000 TL çekildi. İşlemi yapan: Selin' (kasa −1.000.000). Kerem: 'Bir milyon... Selin mi çekti?' Cem sırıtarak kalkar, cebinden GRİ KASKET kaldırıma düşer (S1'deki kasketin aynısı). Hayri: 'Abi... bu kasketi ben bir yerden tanıyorum.' Kerem donar.
-Kasa: 5.358.850 −150 −1.000.000 = 4.358.700. Kanca: gri kasket. Hook yazısı: 'Hesap kuzenden!'
+## YÖN DEĞİŞİKLİĞİ (kullanıcı 25.12 10:42-10:45)
+- Her sahne TEK BAŞINA güldürsün. Hikâye sadece Selin–Cem üzerinden dönmesin; ana malzeme Kerem'in emlakçılığı: masada komik/gerçekçi SATILIK İLANLARI okunur (abartılı ilan dili: 'denize sıfır' Keçiören, 'metroya 5 dk' koşarak vb.), Kerem ilan numarasını arar: 'Uygun görürseniz mülkünüzü biz satabiliriz.' Kimi ev sahibi terler/kekeler, kimi ilanı Kerem'e verir.
+- Kerem her bölümde Cem'e ÜSTÜNLÜK kurar, Cem'i şah mat eder (Cem hep kaybeden, komik kötü). Selin kavsi arka planda, kısa dokunuşlarla devam.
+- Takipçi için: soğuk açılış (en komik/şok an ilk 1.5 sn), 'Önceki bölümde' 2 sn kartı, kanca anında 'TAKİP ET' yazısı.
+## S2 Bölüm 7 'Denize Sıfır' — SENARYO (25.12; 18:10 rutininde üretilecek; dış mekân: tabela önündeki masa + kırmızı Togg; 4 klip)
+K1 masa: Hayri telefondan ilan okur: 'Satılık daire... denize sıfır! Keçiören'de!' Kerem: 'Hayri, Keçiören'de deniz mi var?' Hayri: 'Yağmur yağınca var abi!'
+K2 Kerem ilanı arar (hoparlör, ev sahibi sesi): Kerem: 'Merhaba, ilanınız için aradım. Uygun görürseniz mülkünüzü biz satabiliriz.' Ev sahibi (terli, kekeleyen ses): 'Ş-şey Kerem Bey... deniz değil de... bodrumu su basıyor.' Kerem: 'Önce tapu, sonra deniz!'
+K3 ikinci ilan (kart: 'Satılık 3+1, metroya 5 dk*' / '*koşarak'): Kerem arar, aynı cümle. Teyze sesi: 'Ay evladım, sesin çok güven verdi... ilan senin!' Hayri: 'Çay taze, haber taze... portföy de taze!' (kart: '+1 portföy')
+K4 Cem gelir, Kerem'in çayını kapar: 'Hayri, bana iki tost bir çay... hesap kuzenden!' Kerem: 'Hayri, Cem Bey'in hesabını ayrı yaz... dünküler de dahil!' Cem çayı püskürtür. Cem söylenerek kalkarken cebinden GRİ KASKET düşer; Kerem alır, gözlerini kısar (sessiz kanca; S1'deki kasketin aynısı).
+Kasa: Kerem'in iki çayı −40 → 5.358.810. Hook: 'Keçiören'de denize sıfır daire!' Soğuk açılış: Cem'in çayı püskürttüğü an.
