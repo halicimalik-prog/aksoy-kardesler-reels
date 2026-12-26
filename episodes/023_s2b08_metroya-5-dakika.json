@@ -1,0 +1,110 @@
+{
+  "id": "023",
+  "no": 23,
+  "sezon": 2,
+  "sezon_bolum": 8,
+  "title": "Metroya 5 Dakika 🏃‍♂️⏱️ | 2. Sezon",
+  "hook": "Ev sahibi fısıldadı: 'Tapuda evi biraz az gösterelim...' Kerem'in cevabı herkese ders oldu!",
+  "ozet": "Kerem ilan sahibini arar: 'Merhaba, uygun görürseniz mülkünüzü biz satabiliriz.' Ev sahibi fısıldar: 'Satarız Kerem Bey... ama tapuda evi biraz az gösterelim, harç az çıksın, aramızda kalsın!' Hayri: 'Ben bir şey demiyorum ama... fısıldayan adamdan kork abi!' Kerem kameraya döner: 'Olmaz! Tapuda evin gerçek bedeli yazılır. Düşük gösterene hem alıcıya hem satıcıya yüzde yüz vergi cezası var!' Ev sahibi: 'Şey... tamam Kerem Bey, gerçeğini yazalım.' Alıcı sorar: 'Teyzenin dairesi metroya gerçekten beş dakika mı?' Kerem: 'Hayri, kronometre!' Hayri koşup döner: 'Abi... beş dakika... gidiş geliş!' (koşu primi −100). Cem: 'Teyzenin dairesini ben satıyorum, yetki bende!' Kerem dosyayı koyar: 'Önce belge, Cem Bey.' Tarık gelir, gri kasketi alır: 'Bu şapkayı başka biri de taşırdı...'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Outdoor table: Kerem calls, the owner whispers about showing a lower price at the land registry",
+      "diyalog": [
+        [
+          "Kerem",
+          "Merhaba, uygun görürseniz mülkünüzü biz satabiliriz."
+        ],
+        [
+          "Ev sahibi (telefon)",
+          "Satarız Kerem Bey... ama tapuda evi biraz az gösterelim, harç az çıksın, aramızda kalsın!"
+        ],
+        [
+          "Hayri",
+          "Ben bir şey demiyorum ama... fısıldayan adamdan kork abi!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem's public service announcement to camera",
+      "diyalog": [
+        [
+          "Kerem",
+          "Olmaz! Tapuda evin gerçek bedeli yazılır. Düşük gösterene hem alıcıya hem satıcıya yüzde yüz vergi cezası var!"
+        ],
+        [
+          "Ev sahibi (telefon)",
+          "Şey... tamam Kerem Bey, gerçeğini yazalım."
+        ]
+      ],
+      "ekran_yazisi": "KEREM'DEN UYARI: Tapuda gerçek bedeli yazın • Eksik beyana %100 vergi cezası + faiz • Satış bozulursa tapuda yazan bedel esas alınabilir"
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Hayri runs the 'metro in 5 minutes' test",
+      "diyalog": [
+        [
+          "Alıcı (telefon)",
+          "Teyzenin dairesi metroya gerçekten beş dakika mı?"
+        ],
+        [
+          "Kerem",
+          "Hayri, kronometre!"
+        ],
+        [
+          "Hayri",
+          "Abi... beş dakika... gidiş geliş!"
+        ]
+      ],
+      "ekran_yazisi": "Kasa: -100 TL koşu primi"
+    },
+    {
+      "n": 4,
+      "sure_sn": 11,
+      "gorsel_prompt": "Cem claims the listing, Kerem shows the authorization; Tarık arrives and picks up the grey cap",
+      "diyalog": [
+        [
+          "Cem",
+          "Teyzenin dairesini ben satıyorum, yetki bende!"
+        ],
+        [
+          "Kerem",
+          "Önce belge, Cem Bey."
+        ],
+        [
+          "Tarık",
+          "Bu şapkayı başka biri de taşırdı..."
+        ]
+      ],
+      "ekran_yazisi": "YETKİ BELGESİ | Bu şapka kimin? TAKİP ET!"
+    }
+  ],
+  "caption": "Metroya 5 Dakika 🏃‍♂️⏱️ | 2. Sezon Bölüm 8\n\nKerem ilan sahibini aradı: 'Uygun görürseniz mülkünüzü biz satabiliriz.' 📞\nEv sahibi fısıldadı: 'Tapuda evi biraz az gösterelim, harç az çıksın, aramızda kalsın!' 🤫\nHayri: 'Ben bir şey demiyorum ama... fısıldayan adamdan kork abi!' 😂\n\nKerem kameraya döndü: 'Olmaz! Tapuda evin gerçek bedeli yazılır. Düşük gösterene hem alıcıya hem satıcıya yüzde yüz vergi cezası var!' ⚖️\n\nSonra alıcı sordu: 'Metroya gerçekten beş dakika mı?' Hayri kronometreyle koştu: 'Abi... beş dakika... gidiş geliş!' 🏃‍♂️💨\n\nCem: 'Yetki bende!' Kerem: 'Önce belge, Cem Bey.' ♟️ Şah mat.\nVe Tarık geldi... gri kasketi eline aldı: 'Bu şapkayı başka biri de taşırdı...' 🧢👀\n\nSen tapuda düşük gösterme teklifi aldın mı? 👇 Yorumlara yaz!\n📌 Devamı yarın 17:45'te — kaçırmamak için takip et!\n\n💡 Kerem'in uyarısı: 2026'dan itibaren tapuda eksik beyana yüzde 100 vergi ziyaı cezası ve gecikme faizi uygulanıyor; alıcı da satıcı da sorumlu. Satış bozulursa tapuda yazan bedel esas alınabilir. Tapuda gerçek bedeli yazın; şüphede bir uzmana danışın.\n\nKurgusal bir komedi serisidir; hukuki veya vergi danışmanlığı değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#emlakprime",
+    "#kecioren",
+    "#ankara",
+    "#emlak",
+    "#tapu",
+    "#tapuharci",
+    "#gercekbeyan",
+    "#emlakci",
+    "#komedi",
+    "#mizah",
+    "#togg",
+    "#2sezon",
+    "#reels",
+    "#kesfet"
+  ],
+  "kasa": {
+    "once": 5358810,
+    "sonra": 5358710
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/34a0f562-6e1f-44b2-8400-f7ff8e13ca4b.mp4"
+}
