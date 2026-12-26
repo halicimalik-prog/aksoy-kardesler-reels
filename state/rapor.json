@@ -5,6 +5,12 @@
    "saat": "17:50",
    "takipci": 58,
    "gonderi": 20
+  },
+  {
+   "tarih": "2026-12-26",
+   "saat": "17:47",
+   "takipci": 58,
+   "gonderi": 21
   }
  ],
  "bolumler": {
@@ -29,7 +35,7 @@
   "009": {
    "tarih": "2026-12-13",
    "permalink": "https://www.instagram.com/reel/Dg5IF4kN64m/",
-   "likes": 211,
+   "likes": 210,
    "comments": 2
   },
   "010": {
@@ -95,6 +101,12 @@
   "020": {
    "tarih": "2026-12-25",
    "permalink": "https://www.instagram.com/reel/DhYB_MTB-QG/",
+   "likes": 12,
+   "comments": 2
+  },
+  "021": {
+   "tarih": "2026-12-26",
+   "permalink": "https://www.instagram.com/reel/DhamcFlBKzg/",
    "likes": 0,
    "comments": 0
   }
@@ -103,7 +115,7 @@
   "kullanici": "aksoykardeslers",
   "takipci": 58,
   "takip_edilen": 5,
-  "gonderi": 20
+  "gonderi": 21
  },
- "guncellendi": "2026-12-25 17:50"
+ "guncellendi": "2026-12-26 17:47"
 }
