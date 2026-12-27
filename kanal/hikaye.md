@@ -216,3 +216,8 @@ K2: Alıcı (telefon): 'Kerem Bey, Cem Bey teyzenin dairesi için kapora istiyor
 K3: Cem gelir: 'Kerem, kaporayı ben aldım, iş bitti!' Kerem telefonunu gösterir (kart: 'Tapu maliki: Nebahat Teyze — Yetkili emlakçı: Kerem Aksoy'): 'Daire teyzenin, yetki bende. Kaporayı geri ver, Cem Bey.' Hayri: 'Çay taze, haber taze... Cem Bey'in yalanı bayat!' (Kerem şah mat)
 K4: Tarık kasketi masaya koyar: 'Kerem, bu kasket Bahattin Amca'nın.' Kerem Cem'e döner: 'Cem... sen kimsin?' Cem donar. Kart 'Cem kim? TAKİP ET!'
 Kasa: kapora geri alınıp alıcıya iade (Kerem'in kasası değişmez) + çay −40 → 5.358.670.
+
+## ⏸ DURAKLATMA (kullanıcı 27.12 21:02): "Bunu şimdilik bekletelim, belli bir süre video üretme ve paylaşma."
+- assets/yayinda silindi → robot (saat kapısı + nabız) PAYLAŞMAZ. Kuyrukta bekleyen: 023 'Metroya 5 Dakika' (B8, hazır, video 34a0f562). B9 'Kapora' taslak, üretilmedi.
+- Günlük 18:10 kontrolü iptal edildi. Kullanıcı 'devam' diyene kadar video ÜRETME, PAYLAŞMA.
+- Yeniden başlatmak için: assets/yayinda dosyasını geri ekle (içerik: 'yayinda'), sonra slot saatinde B8 çıkar.
