@@ -208,3 +208,11 @@ K3: Alıcı (telefon, kadın): 'Teyzenin dairesi metroya gerçekten beş dakika 
 K4: Cem: 'Teyzenin dairesini ben satıyorum, yetki bende!' Kerem boş krem dosyayı koyar (kart YETKİ BELGESİ): 'Önce belge, Cem Bey.' Tarık gelir, masadaki gri kasketi görür: 'Bu şapkayı başka biri de taşırdı...' Kart 'Bu şapka kimin? TAKİP ET!'
 
 ## B8 TAMAM (26.12 22:10): video 34a0f562 (50.8 sn), 28.12 17:45 kuyrukta. 4 klip doğrulanmış dış mekân karesiyle (start_image d13cc87b) – hiçbiri içeri kaymadı. Klip 3 ilk denemede 'output sensitive' (nefes nefese/panting tarifi) → iade; tarif 'yorgun, alnını siler' yapılınca geçti. NOT: 'panting/gasping/heavy breathing' kelimelerini prompta YAZMA. Seed Audio video referansıyla ilk denemede geçti. Altyazı: ev sahibi 'Şey... tamam' dedi (Ş-şey değil), sese uyduruldu. Kamu spotu kartı Kerem'in yüzünü kapatmasın diye repliğinden sonra (21.7-26.0) gösterildi.
+
+## S2 Bölüm 9 'Kapora' — TASLAK (27.12; KULLANICI ONAYI BEKLİYOR, onaysız üretme)
+Açılış: Cem'in yakalandığı yüz ifadesi (1.5 sn). Dış mekân masa + Togg.
+K1: Hayri ilan okur: 'Satılık daire, manzaralı! Manzara: karşı komşunun balkonu.' Kerem: 'Hayri, o manzara değil, komşu!' Hayri: 'Abi, komşu da yakışıklı ama!'
+K2: Alıcı (telefon): 'Kerem Bey, Cem Bey teyzenin dairesi için kapora istiyor, elden vereyim mi?' Kerem kameraya (kamu spotu): 'Sakın! Kaporayı sadece tapu sahibine, banka hesabından ve yazılı sözleşmeyle verin. Tapuyu da e-Devlet'ten kontrol edin!' Kart: 'KEREM'DEN UYARI: Kaporayı elden vermeyin • Tapu sahibini e-Devlet'ten kontrol edin • Yazılı sözleşme + banka dekontu'.
+K3: Cem gelir: 'Kerem, kaporayı ben aldım, iş bitti!' Kerem telefonunu gösterir (kart: 'Tapu maliki: Nebahat Teyze — Yetkili emlakçı: Kerem Aksoy'): 'Daire teyzenin, yetki bende. Kaporayı geri ver, Cem Bey.' Hayri: 'Çay taze, haber taze... Cem Bey'in yalanı bayat!' (Kerem şah mat)
+K4: Tarık kasketi masaya koyar: 'Kerem, bu kasket Bahattin Amca'nın.' Kerem Cem'e döner: 'Cem... sen kimsin?' Cem donar. Kart 'Cem kim? TAKİP ET!'
+Kasa: kapora geri alınıp alıcıya iade (Kerem'in kasası değişmez) + çay −40 → 5.358.670.
