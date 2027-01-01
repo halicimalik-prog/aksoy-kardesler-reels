@@ -17,6 +17,12 @@
    "saat": "17:50",
    "takipci": 59,
    "gonderi": 22
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "17:51",
+   "takipci": 60,
+   "gonderi": 23
   }
  ],
  "bolumler": {
@@ -47,37 +53,37 @@
   "010": {
    "tarih": "2026-12-14",
    "permalink": "https://www.instagram.com/reel/Dg7tJoxIYez/",
-   "likes": 9,
+   "likes": 10,
    "comments": 1
   },
   "011": {
    "tarih": "2026-12-15",
    "permalink": "https://www.instagram.com/reel/Dg-RlK-sSfu/",
-   "likes": 7,
+   "likes": 8,
    "comments": 1
   },
   "012": {
    "tarih": "2026-12-16",
    "permalink": "https://www.instagram.com/reel/DhA2kSxQXeC/",
-   "likes": 9,
+   "likes": 10,
    "comments": 0
   },
   "013": {
    "tarih": "2026-12-17",
    "permalink": "https://www.instagram.com/reel/DhDbn_Dt1_w/",
-   "likes": 10,
+   "likes": 11,
    "comments": 0
   },
   "014": {
    "tarih": "2026-12-18",
    "permalink": "https://www.instagram.com/reel/DhGAQE3BMWf/",
-   "likes": 10,
+   "likes": 11,
    "comments": 2
   },
   "015": {
    "tarih": "2026-12-20",
    "permalink": "https://www.instagram.com/reel/DhLedW0BsSv/",
-   "likes": 9,
+   "likes": 10,
    "comments": 0
   },
   "016": {
@@ -89,13 +95,13 @@
   "017": {
    "tarih": "2026-12-22",
    "permalink": "https://www.instagram.com/reel/DhQTOJhP2xj/",
-   "likes": 8,
+   "likes": 9,
    "comments": 0
   },
   "018": {
    "tarih": "2026-12-23",
    "permalink": "https://www.instagram.com/reel/DhS4dz-iUgI/",
-   "likes": 6,
+   "likes": 7,
    "comments": 1
   },
   "019": {
@@ -107,7 +113,7 @@
   "020": {
    "tarih": "2026-12-25",
    "permalink": "https://www.instagram.com/reel/DhYB_MTB-QG/",
-   "likes": 13,
+   "likes": 14,
    "comments": 2
   },
   "021": {
@@ -119,15 +125,21 @@
   "022": {
    "tarih": "2026-12-27",
    "permalink": "https://www.instagram.com/reel/DhdLhZ_yCYE/",
+   "likes": 16,
+   "comments": 2
+  },
+  "023": {
+   "tarih": "2027-01-01",
+   "permalink": "https://www.instagram.com/reel/DhqDkJtqDbo/",
    "likes": 0,
    "comments": 0
   }
  },
  "hesap": {
   "kullanici": "aksoykardeslers",
-  "takipci": 59,
+  "takipci": 60,
   "takip_edilen": 5,
-  "gonderi": 22
+  "gonderi": 23
  },
- "guncellendi": "2026-12-27 17:50"
+ "guncellendi": "2027-01-01 17:51"
 }
