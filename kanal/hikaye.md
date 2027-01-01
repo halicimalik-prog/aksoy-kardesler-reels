@@ -221,3 +221,9 @@ Kasa: kapora geri alınıp alıcıya iade (Kerem'in kasası değişmez) + çay �
 - assets/yayinda silindi → robot (saat kapısı + nabız) PAYLAŞMAZ. Kuyrukta bekleyen: 023 'Metroya 5 Dakika' (B8, hazır, video 34a0f562). B9 'Kapora' taslak, üretilmedi.
 - Günlük 18:10 kontrolü iptal edildi. Kullanıcı 'devam' diyene kadar video ÜRETME, PAYLAŞMA.
 - Yeniden başlatmak için: assets/yayinda dosyasını geri ekle (içerik: 'yayinda'), sonra slot saatinde B8 çıkar.
+
+## YENİ DÖNEM PLANI (kullanıcı 29.12 15:04 + 01.01 14:42) — HENÜZ ÜRETİM YOK (duraklatma sürüyor)
+- Aksoy Kardeşler emlağı bırakır, ARABA AL-SAT işine başlar. Kerem, Emre'yi çağırır (ref 001be0ce, ses c9d77296/3aa01e80 @Audio2). Tarık emlak işine (Keçiören ofisi) devam eder.
+- Kerem ve Emre oto pazarına gidip pazarlık yapıp araba alırlar. Gerçek bilgi: Ankara Açık Oto Pazarı Yenimahalle Macun Mah.; pazarlar genelde pazar günü; uyarılar: kapora verme, ekspertiz, ruhsat-şasi no kontrolü, TRAMER. Araç satışı NOTERDE yapılır.
+- ARABA (kullanıcının fotoğrafı): BMW 5 Serisi G60 (2024), gri. Logosuz Pixar-stil referans: Higgsfield 02229f22-ff3b-4506-b56e-32ea4e119df3 (böbrek ızgara, ince bölünmüş farlar, aero jantlar; amblem yok). Fiyat repliklerini yazmadan önce güncel ilan fiyatına bak. Kerem'in kasası (5.358.710) yetmeyebilir → Togg takası fikri.
+- B8 'Metroya 5 Dakika' (emlak) hazır bekliyor; ne olacağı kullanıcıya soruldu. B9 'Kapora' taslağı iptal.
