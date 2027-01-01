@@ -1,0 +1,122 @@
+{
+  "id": "024",
+  "no": 24,
+  "sezon": 3,
+  "sezon_bolum": 1,
+  "title": "Anahtar Teslim 🔑🚗 | Yeni Dönem",
+  "hook": "Kerem emlağı bıraktı, Emre'yle oto pazarına indi! 5.750.000 isteyen satıcıya Emre'nin teklifi: 'Çay da benden!'",
+  "ozet": "Kerem ofisin anahtarını Tarık'a verir: 'Abi, emlak artık sende. Ben araba işine giriyorum!' Tarık: 'Önce belge demeyi unutma!' Kerem, Emre'yi arar: 'Emre, pazar sabahı oto pazarına gidiyoruz!' Emre: 'Abi, pazarlıkta benden iyisi yok!' Oto pazarında Nurten Abla gri sedanı över: 'Tertemiz araba, boyasız, değişensiz, hatasız!' Emre: 'Abla, bunu herkes diyor!' Kerem: 'O zaman önce ekspertize gidelim.' Nurten: 'Gidelim tabii...' Kerem kameraya: 'Oto pazarında kaporayı elden vermeyin! Önce ekspertiz, sonra TRAMER kaydı. Ruhsattaki şasi numarasını da arabadakiyle karşılaştırın!' Emre: 'Abi, ekspertiz temiz çıktı!' Nurten: 'Son fiyat beş milyon yedi yüz elli!' Emre: 'Beş milyon dört yüz... Togg da takasta, çay da benden!' Nurten: 'Anlaştık!' (5.400.000 = Togg takası 1.500.000 + nakit 3.900.000). Cem bir arabanın arkasından çıkar: 'Kuzenlerim! Bende de size özel araba var!'",
+  "sahneler": [
+    {
+      "n": 1,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem hands the office keys to Tarık outside the shop, calls Emre",
+      "diyalog": [
+        [
+          "Kerem",
+          "Abi, emlak artık sende. Ben araba işine giriyorum!"
+        ],
+        [
+          "Tarık",
+          "Önce belge demeyi unutma!"
+        ],
+        [
+          "Kerem",
+          "Emre, pazar sabahı oto pazarına gidiyoruz!"
+        ],
+        [
+          "Emre (telefon)",
+          "Abi, pazarlıkta benden iyisi yok!"
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 2,
+      "sure_sn": 11,
+      "gorsel_prompt": "Car market: Nurten Abla praises the grey sedan",
+      "diyalog": [
+        [
+          "Nurten Abla",
+          "Tertemiz araba, boyasız, değişensiz, hatasız!"
+        ],
+        [
+          "Emre",
+          "Abla, bunu herkes diyor!"
+        ],
+        [
+          "Kerem",
+          "O zaman önce ekspertize gidelim."
+        ],
+        [
+          "Nurten Abla",
+          "Gidelim tabii..."
+        ]
+      ],
+      "ekran_yazisi": ""
+    },
+    {
+      "n": 3,
+      "sure_sn": 11,
+      "gorsel_prompt": "Kerem's public service announcement at the car market",
+      "diyalog": [
+        [
+          "Kerem",
+          "Oto pazarında kaporayı elden vermeyin! Önce ekspertiz, sonra TRAMER kaydı. Ruhsattaki şasi numarasını da arabadakiyle karşılaştırın!"
+        ],
+        [
+          "Emre",
+          "Abi, ekspertiz temiz çıktı!"
+        ]
+      ],
+      "ekran_yazisi": "KEREM'DEN UYARI: Kapora yok • Ekspertiz • TRAMER • Ruhsat-şasi no kontrolü • Satış noterde"
+    },
+    {
+      "n": 4,
+      "sure_sn": 11,
+      "gorsel_prompt": "Bargain and handshake; Cem pops up",
+      "diyalog": [
+        [
+          "Nurten Abla",
+          "Son fiyat beş milyon yedi yüz elli!"
+        ],
+        [
+          "Emre",
+          "Beş milyon dört yüz... Togg da takasta, çay da benden!"
+        ],
+        [
+          "Nurten Abla",
+          "Anlaştık!"
+        ],
+        [
+          "Cem",
+          "Kuzenlerim! Bende de size özel araba var!"
+        ]
+      ],
+      "ekran_yazisi": "5.400.000 = Togg takası 1.500.000 + nakit 3.900.000"
+    }
+  ],
+  "caption": "Anahtar Teslim 🔑🚗 | Aksoy Kardeşler Yeni Dönem\n\nKerem emlağı Tarık'a devretti: 'Abi, emlak artık sende. Ben araba işine giriyorum!'\nTarık: 'Önce belge demeyi unutma!' 😄\n\nVe Emre geri döndü! 'Abi, pazarlıkta benden iyisi yok!' 💪\n\nPazar sabahı oto pazarı... Nurten Abla: 'Tertemiz araba, boyasız, değişensiz, hatasız!'\nEmre: 'Abla, bunu herkes diyor!' 😂\nKerem: 'O zaman önce ekspertize gidelim.'\n\nPazarlık: 'Son fiyat 5.750.000!' — Emre: '5.400.000... Togg da takasta, çay da benden!' 🤝☕\nVe arka sırada kim çıktı? Cem! 'Kuzenlerim! Bende de size özel araba var!' 😏\n\nSen oto pazarında en çok ne duydun: 'Boyasız değişensiz' mi, 'Son fiyat' mı? 👇\n📌 Yeni dönem her gün 17:45'te — takip et!\n\n💡 Kerem'in uyarısı: İkinci el alırken kaporayı elden vermeyin, ekspertiz yaptırın, TRAMER kaydına bakın, ruhsattaki şasi numarasını araçtakiyle karşılaştırın. Satış noterde yapılır.\n\nKurgusal bir komedi serisidir; satın alma tavsiyesi değildir.",
+  "hashtags": [
+    "#aksoykardesler",
+    "#otopazari",
+    "#ikincielaraba",
+    "#arabaalsat",
+    "#ekspertiz",
+    "#tramer",
+    "#ankara",
+    "#pazarlik",
+    "#komedi",
+    "#mizah",
+    "#animasyon",
+    "#dizi",
+    "#yenidonem",
+    "#reels",
+    "#kesfet"
+  ],
+  "kasa": {
+    "once": 5358710,
+    "sonra": 1458710
+  },
+  "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MKPOmF7ngIMr8HhG8X5MT58qef/bf8783b7-3697-4c37-81b0-094c8949eb72.mp4"
+}

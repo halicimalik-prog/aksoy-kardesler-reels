@@ -232,3 +232,11 @@ Kasa: kapora geri alınıp alıcıya iade (Kerem'in kasası değişmez) + çay �
 - assets/yayinda geri eklendi → B8 'Metroya 5 Dakika' 01.01 17:45'te çıkar (son emlak bölümü).
 - Normal rutin: her gün 18:10 kontrol + sıradaki bölümü üret, kontrol et, kuyruğa koy; kullanıcı itiraz etmezse paylaşılır.
 - Sıradaki: YENİ DÖNEM 1. bölüm 'Anahtar Teslim' (araba al-sat, Emre, oto pazarı, G60 ref 02229f22). Fiyatları üretim öncesi güncel ilanlardan kontrol et.
+
+## YENİ DÖNEM B1 'Anahtar Teslim' TAMAM (01.01.2027 18:40): episodes/024, video bf8783b7 (50.7 sn), 02.01 17:45 kuyrukta.
+- Yeni karakter NURTEN ABLA (oto pazarı satıcısı): ref f4a3de43-46e0-406b-8fbe-79949e88c3f4 (kısa, tombul, 55, PLATİN GÜMÜŞ kısa diken saç, altın halka küpe, siyah deri ceket + leopar bluz). İlk sürüm bakır-kızıl saçlıydı → Selin'e benzediği için gümüşe çevrildi (karşılaştırma kuralı). Ses: 55 yaş, boğuk, yüksek sesli pazarcı kadın.
+- Oto pazarı set karesi (Kerem+Emre+Nurten+gri G60): 2ab7635b-66d3-4eaf-8a78-4991980ed1e3 → start_image. G60 logosuz kontrol edildi.
+- Kasa: 5.358.710 → BMW 5.400.000 (Togg takası 1.500.000 + nakit 3.900.000) → 1.458.710. Kerem artık gri BMW'nin sahibi, Togg gitti.
+- Fiyat kaynağı: 2024 520i M Sport ikinci el ilanları ~5.39–5.75 milyon TL (Eylül-Ekim 2026).
+- Kanca: Cem oto pazarında 'Kuzenlerim! Bende de size özel araba var!'
+- Sandbox 01.01'de silinmişti; tools repodan geri yüklendi; prep2/post2 ~/redub/s3e1'de yeniden yazıldı (Emre @Audio2 3aa01e80).
