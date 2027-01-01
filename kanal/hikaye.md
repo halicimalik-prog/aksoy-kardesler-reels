@@ -227,3 +227,8 @@ Kasa: kapora geri alınıp alıcıya iade (Kerem'in kasası değişmez) + çay �
 - Kerem ve Emre oto pazarına gidip pazarlık yapıp araba alırlar. Gerçek bilgi: Ankara Açık Oto Pazarı Yenimahalle Macun Mah.; pazarlar genelde pazar günü; uyarılar: kapora verme, ekspertiz, ruhsat-şasi no kontrolü, TRAMER. Araç satışı NOTERDE yapılır.
 - ARABA (kullanıcının fotoğrafı): BMW 5 Serisi G60 (2024), gri. Logosuz Pixar-stil referans: Higgsfield 02229f22-ff3b-4506-b56e-32ea4e119df3 (böbrek ızgara, ince bölünmüş farlar, aero jantlar; amblem yok). Fiyat repliklerini yazmadan önce güncel ilan fiyatına bak. Kerem'in kasası (5.358.710) yetmeyebilir → Togg takası fikri.
 - B8 'Metroya 5 Dakika' (emlak) hazır bekliyor; ne olacağı kullanıcıya soruldu. B9 'Kapora' taslağı iptal.
+
+## ▶ DEVAM (kullanıcı 01.01.2027 14:56): "Paylaş normal rutine dön."
+- assets/yayinda geri eklendi → B8 'Metroya 5 Dakika' 01.01 17:45'te çıkar (son emlak bölümü).
+- Normal rutin: her gün 18:10 kontrol + sıradaki bölümü üret, kontrol et, kuyruğa koy; kullanıcı itiraz etmezse paylaşılır.
+- Sıradaki: YENİ DÖNEM 1. bölüm 'Anahtar Teslim' (araba al-sat, Emre, oto pazarı, G60 ref 02229f22). Fiyatları üretim öncesi güncel ilanlardan kontrol et.
